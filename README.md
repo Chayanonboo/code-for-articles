@@ -17,3 +17,9 @@ Python, public data: [code_Python/social-media-insights](code_Python/social-medi
 
 ## 5. Marine Cargo Risk & Automated Monthly Report
 Python, public data: [code_Python/marine-cargo-risk](code_Python/marine-cargo-risk)
+
+## 6. Brazilian E-Commerce Product RFM (Olist)
+BigQuery SQL: [code_SQL/Olist_Product_RFM.sql](code_SQL/Olist_Product_RFM.sql)
+from this article : https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/
+
+To run it, load the [Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) into BigQuery and replace the project and dataset names in the query with your own.
