@@ -1,0 +1,163 @@
+{
+  "part_a": {
+    "period": "FY2005-FY2010 (years ending June)",
+    "gwp_aud_m": 40663.0,
+    "gic_aud_m": 26435.0,
+    "overall_loss_ratio": 0.6501,
+    "loss_ratio_by_line": {
+      "Commercial (Fire & ISR)": 0.6119,
+      "Home (Houseowners)": 0.6769
+    },
+    "loss_ratio_by_state": {
+      "NSW+ACT": 0.5396,
+      "NT": 0.4367,
+      "QLD": 0.9031,
+      "SA": 0.5736,
+      "TAS": 0.7089,
+      "VIC": 0.6821,
+      "WA": 0.6107
+    },
+    "worst_cell": {
+      "line": "Commercial (Fire & ISR)",
+      "state": "QLD",
+      "lr": 1.1437
+    },
+    "cells_above_100pct": 1,
+    "loss_ratio_by_line_year": {
+      "Commercial (Fire & ISR)|2005": 0.4211,
+      "Commercial (Fire & ISR)|2006": 0.4605,
+      "Commercial (Fire & ISR)|2007": 0.5635,
+      "Commercial (Fire & ISR)|2008": 1.1022,
+      "Commercial (Fire & ISR)|2009": 0.6786,
+      "Commercial (Fire & ISR)|2010": 0.4528,
+      "Home (Houseowners)|2005": 0.5621,
+      "Home (Houseowners)|2006": 0.6021,
+      "Home (Houseowners)|2007": 0.6928,
+      "Home (Houseowners)|2008": 0.6406,
+      "Home (Houseowners)|2009": 0.8506,
+      "Home (Houseowners)|2010": 0.6676
+    },
+    "worst_line_year": {
+      "key": "Commercial (Fire & ISR)|2008",
+      "lr": 1.1022
+    },
+    "volatility_std_by_cell": {
+      "Commercial (Fire & ISR)|NSW+ACT": 0.1278,
+      "Commercial (Fire & ISR)|NT": 0.1613,
+      "Commercial (Fire & ISR)|QLD": 1.3221,
+      "Commercial (Fire & ISR)|SA": 0.1168,
+      "Commercial (Fire & ISR)|TAS": 0.7688,
+      "Commercial (Fire & ISR)|VIC": 0.1473,
+      "Commercial (Fire & ISR)|WA": 0.2061,
+      "Home (Houseowners)|NSW+ACT": 0.1197,
+      "Home (Houseowners)|NT": 0.1039,
+      "Home (Houseowners)|QLD": 0.1766,
+      "Home (Houseowners)|SA": 0.0497,
+      "Home (Houseowners)|TAS": 0.0582,
+      "Home (Houseowners)|VIC": 0.2518,
+      "Home (Houseowners)|WA": 0.2469
+    }
+  },
+  "part_b": {
+    "policies": 7160,
+    "base_claim_rate": 0.2282,
+    "test_policies": 1790,
+    "test_claim_rate": 0.2279,
+    "models": {
+      "Logistic regression": {
+        "cv_auc_mean": 0.7249,
+        "cv_auc_std": 0.018,
+        "test_auc": 0.7014
+      },
+      "Gradient boosting": {
+        "cv_auc_mean": 0.7127,
+        "cv_auc_std": 0.0198,
+        "test_auc": 0.691
+      }
+    },
+    "best_model": "Logistic regression",
+    "tier_cutoffs_score": [
+      0.1564,
+      0.3467
+    ],
+    "tiers_test": {
+      "Low": {
+        "policies": 743,
+        "claims": 93,
+        "claim_rate": 0.1252,
+        "avg_score": 0.0966,
+        "share_policies": 0.4151,
+        "share_claims": 0.2279,
+        "relativity": 0.5491
+      },
+      "Medium": {
+        "policies": 719,
+        "claims": 153,
+        "claim_rate": 0.2128,
+        "avg_score": 0.2373,
+        "share_policies": 0.4017,
+        "share_claims": 0.375,
+        "relativity": 0.9336
+      },
+      "High": {
+        "policies": 328,
+        "claims": 162,
+        "claim_rate": 0.4939,
+        "avg_score": 0.4817,
+        "share_policies": 0.1832,
+        "share_claims": 0.3971,
+        "relativity": 2.1669
+      }
+    },
+    "high_vs_low_claim_rate_ratio": 3.95,
+    "claim_rate_by_building_type": {
+      "1": 0.1772,
+      "2": 0.2154,
+      "3": 0.2528,
+      "4": 0.3377
+    },
+    "claim_rate_by_settlement": {
+      "R": 0.2499,
+      "U": 0.2062
+    },
+    "claim_rate_by_size_band": {
+      "XS (<=457m2)": 0.0957,
+      "S": 0.14,
+      "M": 0.2074,
+      "L": 0.2427,
+      "XL (>2,787m2)": 0.4592
+    },
+    "geo_zones_n100": 21,
+    "geo_zone_claim_rate_range": [
+      0.1379,
+      0.363
+    ],
+    "top_features": {
+      "Log_Dimension": 0.1449,
+      "Insured_Period": 0.0223,
+      "Building_Type": 0.0161,
+      "Windows": 0.016,
+      "Building_Fenced": 0.0118
+    },
+    "tier_profile": {
+      "Low": {
+        "median_size_m2": 470.0,
+        "pct_type4": 0.051,
+        "pct_residential": 0.221,
+        "pct_rural": 0.443
+      },
+      "Medium": {
+        "median_size_m2": 1400.0,
+        "pct_type4": 0.117,
+        "pct_residential": 0.313,
+        "pct_rural": 0.478
+      },
+      "High": {
+        "median_size_m2": 4244.997,
+        "pct_type4": 0.268,
+        "pct_residential": 0.442,
+        "pct_rural": 0.683
+      }
+    }
+  }
+}

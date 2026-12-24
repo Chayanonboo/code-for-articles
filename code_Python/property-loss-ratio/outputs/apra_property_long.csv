@@ -1,0 +1,97 @@
+Line,State,FY,GWP,GIC
+Home (Houseowners),NSW+ACT,2005,1221.0,659.0
+Commercial (Fire & ISR),NSW+ACT,2005,1135.0,515.0
+Home (Houseowners),NSW+ACT,2006,1234.0,632.0
+Commercial (Fire & ISR),NSW+ACT,2006,1165.0,460.0
+Home (Houseowners),NSW+ACT,2007,1446.0,1100.0
+Commercial (Fire & ISR),NSW+ACT,2007,1096.0,603.0
+Home (Houseowners),NSW+ACT,2008,1443.0,809.0
+Commercial (Fire & ISR),NSW+ACT,2008,1168.0,780.0
+Home (Houseowners),NSW+ACT,2009,1613.0,1065.0
+Commercial (Fire & ISR),NSW+ACT,2009,1361.0,827.0
+Home (Houseowners),NSW+ACT,2010,1931.0,808.0
+Commercial (Fire & ISR),NSW+ACT,2010,1317.0,445.0
+Home (Houseowners),VIC,2005,785.0,422.0
+Commercial (Fire & ISR),VIC,2005,730.0,275.0
+Home (Houseowners),VIC,2006,828.0,457.0
+Commercial (Fire & ISR),VIC,2006,668.0,304.0
+Home (Houseowners),VIC,2007,904.0,479.0
+Commercial (Fire & ISR),VIC,2007,686.0,387.0
+Home (Houseowners),VIC,2008,934.0,632.0
+Commercial (Fire & ISR),VIC,2008,698.0,544.0
+Home (Houseowners),VIC,2009,1062.0,1162.0
+Commercial (Fire & ISR),VIC,2009,778.0,488.0
+Home (Houseowners),VIC,2010,1135.0,1135.0
+Commercial (Fire & ISR),VIC,2010,826.0,559.0
+Home (Houseowners),QLD,2005,610.0,407.0
+Commercial (Fire & ISR),QLD,2005,364.0,175.0
+Home (Houseowners),QLD,2006,669.0,566.0
+Commercial (Fire & ISR),QLD,2006,360.0,241.0
+Home (Houseowners),QLD,2007,745.0,648.0
+Commercial (Fire & ISR),QLD,2007,359.0,296.0
+Home (Houseowners),QLD,2008,820.0,633.0
+Commercial (Fire & ISR),QLD,2008,364.0,1390.0
+Home (Houseowners),QLD,2009,922.0,986.0
+Commercial (Fire & ISR),QLD,2009,395.0,392.0
+Home (Houseowners),QLD,2010,1123.0,628.0
+Commercial (Fire & ISR),QLD,2010,433.0,108.0
+Home (Houseowners),SA,2005,255.0,136.0
+Commercial (Fire & ISR),SA,2005,176.0,63.0
+Home (Houseowners),SA,2006,261.0,155.0
+Commercial (Fire & ISR),SA,2006,169.0,70.0
+Home (Houseowners),SA,2007,284.0,189.0
+Commercial (Fire & ISR),SA,2007,165.0,94.0
+Home (Houseowners),SA,2008,293.0,190.0
+Commercial (Fire & ISR),SA,2008,174.0,80.0
+Home (Houseowners),SA,2009,308.0,200.0
+Commercial (Fire & ISR),SA,2009,170.0,116.0
+Home (Houseowners),SA,2010,337.0,216.0
+Commercial (Fire & ISR),SA,2010,201.0,93.0
+Home (Houseowners),WA,2005,301.0,158.0
+Commercial (Fire & ISR),WA,2005,215.0,80.0
+Home (Houseowners),WA,2006,333.0,189.0
+Commercial (Fire & ISR),WA,2006,224.0,115.0
+Home (Houseowners),WA,2007,360.0,176.0
+Commercial (Fire & ISR),WA,2007,227.0,57.0
+Home (Houseowners),WA,2008,397.0,219.0
+Commercial (Fire & ISR),WA,2008,252.0,94.0
+Home (Houseowners),WA,2009,351.0,220.0
+Commercial (Fire & ISR),WA,2009,247.0,200.0
+Home (Houseowners),WA,2010,479.0,549.0
+Commercial (Fire & ISR),WA,2010,287.0,186.0
+Home (Houseowners),TAS,2005,63.0,38.0
+Commercial (Fire & ISR),TAS,2005,37.0,14.0
+Home (Houseowners),TAS,2006,65.0,45.0
+Commercial (Fire & ISR),TAS,2006,36.0,16.0
+Home (Houseowners),TAS,2007,71.0,51.0
+Commercial (Fire & ISR),TAS,2007,37.0,14.0
+Home (Houseowners),TAS,2008,79.0,60.0
+Commercial (Fire & ISR),TAS,2008,40.0,91.0
+Home (Houseowners),TAS,2009,86.0,65.0
+Commercial (Fire & ISR),TAS,2009,48.0,17.0
+Home (Houseowners),TAS,2010,98.0,72.0
+Commercial (Fire & ISR),TAS,2010,51.0,21.0
+Home (Houseowners),NT,2005,8.0,3.0
+Commercial (Fire & ISR),NT,2005,12.0,2.0
+Home (Houseowners),NT,2006,10.0,3.0
+Commercial (Fire & ISR),NT,2006,14.0,8.0
+Home (Houseowners),NT,2007,12.0,5.0
+Commercial (Fire & ISR),NT,2007,14.0,5.0
+Home (Houseowners),NT,2008,13.0,6.0
+Commercial (Fire & ISR),NT,2008,15.0,9.0
+Home (Houseowners),NT,2009,14.0,7.0
+Commercial (Fire & ISR),NT,2009,19.0,8.0
+Home (Houseowners),NT,2010,15.0,9.0
+Commercial (Fire & ISR),NT,2010,12.0,4.0
+Home (Houseowners),Total,2005,3244.0,1824.0
+Commercial (Fire & ISR),Total,2005,2669.0,1125.0
+Home (Houseowners),Total,2006,3400.0,2047.0
+Commercial (Fire & ISR),Total,2006,2636.0,1213.0
+Home (Houseowners),Total,2007,3821.0,2650.0
+Commercial (Fire & ISR),Total,2007,2584.0,1457.0
+Home (Houseowners),Total,2008,3979.0,2550.0
+Commercial (Fire & ISR),Total,2008,2710.0,2987.0
+Home (Houseowners),Total,2009,4356.0,3706.0
+Commercial (Fire & ISR),Total,2009,3017.0,2047.0
+Home (Houseowners),Total,2010,5117.0,3417.0
+Commercial (Fire & ISR),Total,2010,3126.0,1417.0

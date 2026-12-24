@@ -1,0 +1,222 @@
+{
+ "n_raw": 14640,
+ "n_clean": 14485,
+ "date_min": "2015-02-16 23:36:05",
+ "date_max": "2015-02-24 11:53:37",
+ "neg_share": 0.6269934414911978,
+ "pos_share": 0.1611322057300656,
+ "neu_share": 0.21187435277873662,
+ "net_sentiment": -0.46586123576113225,
+ "rt_rate": 0.052813255091473936,
+ "metrics": {
+  "baseline_acc": 0.6268553676216776,
+  "vader_acc": 0.5460821539523645,
+  "vader_f1": 0.5131265436012642,
+  "model_acc": 0.8053158439765274,
+  "model_f1": 0.7557087377032482,
+  "report": {
+   "negative": {
+    "precision": 0.8891402714932126,
+    "recall": 0.8656387665198237,
+    "f1-score": 0.8772321428571429,
+    "support": 1816.0
+   },
+   "neutral": {
+    "precision": 0.6240928882438317,
+    "recall": 0.7003257328990228,
+    "f1-score": 0.6600153491941673,
+    "support": 614.0
+   },
+   "positive": {
+    "precision": 0.7522727272727273,
+    "recall": 0.708779443254818,
+    "f1-score": 0.7298787210584344,
+    "support": 467.0
+   },
+   "accuracy": 0.8053158439765274,
+   "macro avg": {
+    "precision": 0.7551686290032572,
+    "recall": 0.7582479808912215,
+    "f1-score": 0.7557087377032482,
+    "support": 2897.0
+   },
+   "weighted avg": {
+    "precision": 0.8109020124438212,
+    "recall": 0.8053158439765274,
+    "f1-score": 0.8074409246006486,
+    "support": 2897.0
+   }
+  },
+  "n_test": 2897
+ },
+ "airline": {
+  "US Airways": {
+   "tweets": 2913,
+   "neg_share": 0.7769,
+   "pos_share": 0.0923,
+   "retweets": 249,
+   "rt_rate": 0.0409,
+   "net_sentiment": -0.6845
+  },
+  "American": {
+   "tweets": 2604,
+   "neg_share": 0.7158,
+   "pos_share": 0.1179,
+   "retweets": 115,
+   "rt_rate": 0.0284,
+   "net_sentiment": -0.5979
+  },
+  "United": {
+   "tweets": 3822,
+   "neg_share": 0.6889,
+   "pos_share": 0.1287,
+   "retweets": 421,
+   "rt_rate": 0.0992,
+   "net_sentiment": -0.5602
+  },
+  "Southwest": {
+   "tweets": 2420,
+   "neg_share": 0.4901,
+   "pos_share": 0.2355,
+   "retweets": 145,
+   "rt_rate": 0.0355,
+   "net_sentiment": -0.2545
+  },
+  "Delta": {
+   "tweets": 2222,
+   "neg_share": 0.4298,
+   "pos_share": 0.2448,
+   "retweets": 252,
+   "rt_rate": 0.0414,
+   "net_sentiment": -0.185
+  },
+  "Virgin America": {
+   "tweets": 504,
+   "neg_share": 0.3591,
+   "pos_share": 0.3016,
+   "retweets": 26,
+   "rt_rate": 0.0298,
+   "net_sentiment": -0.0575
+  }
+ },
+ "sent": {
+  "negative": {
+   "tweets": 9082,
+   "rt_rate": 0.0655,
+   "rt_mean": 0.0941,
+   "share": 0.627
+  },
+  "neutral": {
+   "tweets": 3069,
+   "rt_rate": 0.0306,
+   "rt_mean": 0.0616,
+   "share": 0.2119
+  },
+  "positive": {
+   "tweets": 2334,
+   "rt_rate": 0.0326,
+   "rt_mean": 0.0703,
+   "share": 0.1611
+  }
+ },
+ "reasons": {
+  "Customer Service Issue": 0.3649,
+  "Late Flight": 0.2087,
+  "Cancelled Flight": 0.1049,
+  "Lost Luggage": 0.0909,
+  "Bad Flight": 0.0727,
+  "Flight Booking Problems": 0.0662,
+  "Flight Attendant Complaints": 0.0601,
+  "longlines": 0.0224,
+  "Damaged Luggage": 0.0092
+ },
+ "reasons_air": {
+  "American": {
+   "Bad Flight": 0.044,
+   "Can't Tell": 0.099,
+   "Cancelled Flight": 0.122,
+   "Customer Service Issue": 0.399,
+   "Damaged Luggage": 0.006,
+   "Flight Attendant Complaints": 0.043,
+   "Flight Booking Problems": 0.067,
+   "Late Flight": 0.126,
+   "Lost Luggage": 0.077,
+   "longlines": 0.018
+  },
+  "Delta": {
+   "Bad Flight": 0.067,
+   "Can't Tell": 0.195,
+   "Cancelled Flight": 0.053,
+   "Customer Service Issue": 0.208,
+   "Damaged Luggage": 0.012,
+   "Flight Attendant Complaints": 0.063,
+   "Flight Booking Problems": 0.046,
+   "Late Flight": 0.282,
+   "Lost Luggage": 0.06,
+   "longlines": 0.015
+  },
+  "Southwest": {
+   "Bad Flight": 0.076,
+   "Can't Tell": 0.134,
+   "Cancelled Flight": 0.137,
+   "Customer Service Issue": 0.33,
+   "Damaged Luggage": 0.012,
+   "Flight Attendant Complaints": 0.032,
+   "Flight Booking Problems": 0.051,
+   "Late Flight": 0.128,
+   "Lost Luggage": 0.076,
+   "longlines": 0.024
+  },
+  "US Airways": {
+   "Bad Flight": 0.046,
+   "Can't Tell": 0.109,
+   "Cancelled Flight": 0.084,
+   "Customer Service Issue": 0.358,
+   "Damaged Luggage": 0.005,
+   "Flight Attendant Complaints": 0.054,
+   "Flight Booking Problems": 0.054,
+   "Late Flight": 0.2,
+   "Lost Luggage": 0.068,
+   "longlines": 0.022
+  },
+  "United": {
+   "Bad Flight": 0.082,
+   "Can't Tell": 0.144,
+   "Cancelled Flight": 0.069,
+   "Customer Service Issue": 0.259,
+   "Damaged Luggage": 0.008,
+   "Flight Attendant Complaints": 0.064,
+   "Flight Booking Problems": 0.055,
+   "Late Flight": 0.199,
+   "Lost Luggage": 0.102,
+   "longlines": 0.018
+  },
+  "Virgin America": {
+   "Bad Flight": 0.105,
+   "Can't Tell": 0.122,
+   "Cancelled Flight": 0.099,
+   "Customer Service Issue": 0.331,
+   "Damaged Luggage": 0.022,
+   "Flight Attendant Complaints": 0.028,
+   "Flight Booking Problems": 0.155,
+   "Late Flight": 0.094,
+   "Lost Luggage": 0.028,
+   "longlines": 0.017
+  }
+ },
+ "feat": {
+  "has_hashtag": {
+   "false": 0.04639854953024559,
+   "true": 0.08592088472990217
+  },
+  "has_url": {
+   "false": 0.04909172796877346,
+   "true": 0.09544282029234738
+  }
+ },
+ "peak_hour": {
+  "hour": 9.0,
+  "tweets": 952.0,
+  "neg_share": 0.6071428571428571
+ }
+}

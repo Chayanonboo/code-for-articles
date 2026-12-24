@@ -1,0 +1,7 @@
+ship_group,events,serious_plus,serious_rate
+Bulk carrier,151,2,0.0132
+Container ship,212,6,0.0283
+General cargo,622,24,0.0386
+Other cargo,97,2,0.0206
+Ro-Ro cargo,198,22,0.1111
+Tanker,339,11,0.0324

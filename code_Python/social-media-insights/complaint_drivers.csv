@@ -1,0 +1,61 @@
+airline,negativereason,tweets,share_of_airline_negatives
+American,Bad Flight,82,0.043991416309012876
+American,Can't Tell,184,0.09871244635193133
+American,Cancelled Flight,228,0.1223175965665236
+American,Customer Service Issue,743,0.39860515021459225
+American,Damaged Luggage,11,0.005901287553648069
+American,Flight Attendant Complaints,81,0.04345493562231759
+American,Flight Booking Problems,124,0.06652360515021459
+American,Late Flight,234,0.1255364806866953
+American,Lost Luggage,144,0.07725321888412018
+American,longlines,33,0.017703862660944206
+Delta,Bad Flight,64,0.06701570680628273
+Delta,Can't Tell,186,0.19476439790575917
+Delta,Cancelled Flight,51,0.05340314136125655
+Delta,Customer Service Issue,199,0.20837696335078534
+Delta,Damaged Luggage,11,0.011518324607329843
+Delta,Flight Attendant Complaints,60,0.06282722513089005
+Delta,Flight Booking Problems,44,0.04607329842931937
+Delta,Late Flight,269,0.28167539267015707
+Delta,Lost Luggage,57,0.05968586387434555
+Delta,longlines,14,0.014659685863874346
+Southwest,Bad Flight,90,0.07588532883642496
+Southwest,Can't Tell,159,0.13406408094435077
+Southwest,Cancelled Flight,162,0.13659359190556492
+Southwest,Customer Service Issue,391,0.3296795952782462
+Southwest,Damaged Luggage,14,0.011804384485666104
+Southwest,Flight Attendant Complaints,38,0.03204047217537943
+Southwest,Flight Booking Problems,61,0.05143338954468803
+Southwest,Late Flight,152,0.1281618887015177
+Southwest,Lost Luggage,90,0.07588532883642496
+Southwest,longlines,29,0.024451939291736932
+US Airways,Bad Flight,104,0.04595669465311533
+US Airways,Can't Tell,246,0.10870525850640743
+US Airways,Cancelled Flight,189,0.08351745470614229
+US Airways,Customer Service Issue,811,0.3583738400353513
+US Airways,Damaged Luggage,11,0.004860804242156429
+US Airways,Flight Attendant Complaints,123,0.054352629253203714
+US Airways,Flight Booking Problems,122,0.05391073795846222
+US Airways,Late Flight,453,0.2001767565178966
+US Airways,Lost Luggage,154,0.06805125939019001
+US Airways,longlines,50,0.02209456473707468
+United,Bad Flight,216,0.08203570072161033
+United,Can't Tell,379,0.14394227117356628
+United,Cancelled Flight,181,0.06874287884542347
+United,Customer Service Issue,681,0.2586403342195215
+United,Damaged Luggage,22,0.008355488036460312
+United,Flight Attendant Complaints,168,0.06380554500569692
+United,Flight Booking Problems,144,0.05469046714774022
+United,Late Flight,525,0.1993923281428029
+United,Lost Luggage,269,0.10216483099126472
+United,longlines,48,0.018230155715913406
+Virgin America,Bad Flight,19,0.10497237569060773
+Virgin America,Can't Tell,22,0.12154696132596685
+Virgin America,Cancelled Flight,18,0.09944751381215469
+Virgin America,Customer Service Issue,60,0.3314917127071823
+Virgin America,Damaged Luggage,4,0.022099447513812154
+Virgin America,Flight Attendant Complaints,5,0.027624309392265192
+Virgin America,Flight Booking Problems,28,0.15469613259668508
+Virgin America,Late Flight,17,0.09392265193370165
+Virgin America,Lost Luggage,5,0.027624309392265192
+Virgin America,longlines,3,0.016574585635359115
