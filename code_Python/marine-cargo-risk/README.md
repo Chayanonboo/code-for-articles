@@ -3,7 +3,9 @@
 Risk analysis of cargo-ship accidents in UK waters, plus a monthly report that is generated automatically.
 Built only from public data: the UK Marine Accident Investigation Branch (MAIB) occurrence database, 2013–2021.
 
-![Monthly trend](outputs/charts/01_monthly_trend.png)
+**[Open the interactive dashboard](https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine)**. It is one HTML page with JavaScript charts ([source](https://github.com/Chayanonboo/Chayanon_Boonthanom_Portfolio/blob/main/docs/dashboards/index.html)). The scripts here clean the data behind it.
+
+[![Dashboard](dashboard/cargo-dashboard-overview.png)](https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine)
 
 ## Problem / Method / Result (ภาษาไทย)
 
