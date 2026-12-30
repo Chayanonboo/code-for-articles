@@ -2,13 +2,24 @@
 
 Which cargo-ship accidents turn serious, and which months were abnormal? A Power BI version of the [marine cargo risk dashboard](https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine), on 1,619 events reported to the UK Marine Accident Investigation Branch (MAIB), 2013–2021.
 
-![Overview page in Power BI Desktop](screenshots/overview.jpg)
-
 ## Open it
 
+**[Download MarineCargoRisk.pbix](https://github.com/Chayanonboo/code-for-articles/raw/main/code_PowerBI/marine-cargo-risk/MarineCargoRisk.pbix)** and open it in [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (Windows, free). The data is already inside.
+
+GitHub cannot show a Power BI report in the browser. Without Power BI Desktop, see the screenshots on this page.
+
+<details>
+<summary>Open the project files instead</summary>
+
+`MarineCargoRisk.pbip` holds the same report as readable text files. It needs the folders next to it, so it does not open when downloaded alone.
+
 1. Download this repository (Code > Download ZIP) and unzip it.
-2. Open `code_PowerBI/marine-cargo-risk/MarineCargoRisk.pbip` in Power BI Desktop (Windows, free).
-3. Select **Refresh**. If asked how to connect, choose **Anonymous**. The data loads from this repository, so there is no path to set.
+2. Open `code_PowerBI/marine-cargo-risk/MarineCargoRisk.pbip` in Power BI Desktop.
+3. Select **Refresh**; the charts are blank until then. If asked how to connect, choose **Anonymous**.
+
+</details>
+
+![Overview page in Power BI Desktop](screenshots/overview.jpg)
 
 ## Pages
 
