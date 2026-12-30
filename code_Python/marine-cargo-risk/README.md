@@ -16,12 +16,12 @@ Built only from public data: the UK Marine Accident Investigation Branch (MAIB) 
 - ใช้ฐานข้อมูลอุบัติเหตุสาธารณะของ UK MAIB ปี 2013–2021 (4,488 แถว) คัดเฉพาะเรือสินค้า (general cargo, container, Ro-Ro cargo, bulk, tanker)
 - Python (pandas) ทำความสะอาดข้อมูล: แปลงวันที่จาก Excel serial, รวมชื่อหมวดที่สะกดต่างกัน, ตัดแถวซ้ำที่เกิดจากผู้บาดเจ็บหลายคน ได้ 1,619 เหตุการณ์ระดับเรือ
 - Risk matrix: ความถี่ต่อปี × น้ำหนักความรุนแรง (Marine incident 1, Less serious 2, Serious 5, Very serious 10)
-- Logistic regression (statsmodels) หาปัจจัยที่เพิ่มโอกาสเกิดเหตุรุนแรง (Serious / Very serious)
+- Logistic regression (statsmodels) หาปัจจัยที่สัมพันธ์กับโอกาสเกิดเหตุรุนแรง (Serious / Very serious) โดยแยกแถวที่ไม่ได้บันทึกสภาพแสงหรือคลื่นเป็นกลุ่ม "ไม่ทราบ"
 - รายงานรายเดือนอัตโนมัติ: สคริปต์ Python สร้างรายงาน HTML พร้อม KPI, กราฟ 24 เดือน และ control limit (ค่าเฉลี่ย 24 เดือนก่อนหน้า + 2 SD) เพื่อแจ้งเตือนเดือนที่ผิดปกติ มีไฟล์ตัวอย่าง GitHub Actions สำหรับตั้งให้รันทุกวันที่ 1 ของเดือน
 
 **Result**
 - เรือ Ro-Ro cargo มีสัดส่วนเหตุรุนแรง 11.1% สูงกว่าค่าเฉลี่ยเรือสินค้า (4.1%) ประมาณ 2.7 เท่า
-- อุบัติเหตุตอนกลางคืน/โพล้เพล้ มีโอกาสรุนแรงเพิ่มขึ้น 2.2 เท่า และคลื่นระดับ 4 ขึ้นไป (≥1.25 ม.) เพิ่มขึ้น 2.5 เท่า (มีนัยสำคัญ p<0.05) ส่วนอายุเรือ ขนาดเรือ และธงเรือไม่มีผลอย่างมีนัยสำคัญ
+- อุบัติเหตุตอนกลางคืน/โพล้เพล้ มี odds ที่จะรุนแรงเป็น 2.5 เท่าของตอนกลางวัน (p = 0.004) ส่วนคลื่นระดับ 4 ขึ้นไป (≥1.25 ม.) ได้ 2.2 เท่า แต่ยังสรุปไม่ได้ชัด (p = 0.064) อายุเรือ ขนาดเรือ และธงเรือไม่มีผลอย่างมีนัยสำคัญ
 - การชนท่า/วัตถุ (Contact) เกิดบ่อยที่สุด 30% ของเหตุการณ์ และมี risk score สูงสุด ส่วนไฟไหม้/ระเบิดเกิดน้อยแต่รุนแรง 11.9%
 - 5 ท่าเรือแรกรวมกันคิดเป็น 42.5% ของเหตุการณ์ทั้งหมด (Liverpool สูงสุด 239 ครั้ง) จึงควรกำหนด rate/เงื่อนไขตามท่าเรือ
 - ระบบ control limit จับเดือนผิดปกติได้ 8 เดือน โดย 3 เดือนอยู่ในปี 2021 ซึ่งมีเหตุการณ์เพิ่มขึ้น 62% จากปี 2020 ลดงานสรุปรายงานรายเดือนจากทำมือเหลือรันสคริปต์ครั้งเดียว
@@ -30,9 +30,9 @@ Built only from public data: the UK Marine Accident Investigation Branch (MAIB) 
 
 **Problem.** Marine cargo underwriters need to know which accident types, ship types and conditions drive severe losses, but accident data is scattered, monthly reporting is manual, and there is no rule for when a month is abnormal enough to investigate.
 
-**Method.** Cleaned the public UK MAIB occurrence database (2013–2021) in pandas and kept cargo ships only (1,619 vessel-level events). Built a frequency × severity risk matrix, fitted a logistic regression for Serious / Very serious outcomes, and wrote a Python report generator that produces a monthly HTML report with KPIs and a statistical control limit (prior 24-month mean + 2 SD). A sample GitHub Actions workflow is included to schedule it for the 1st of each month.
+**Method.** Cleaned the public UK MAIB occurrence database (2013–2021) in pandas and kept cargo ships only (1,619 vessel-level events). Built a frequency × severity risk matrix, fitted a logistic regression for Serious / Very serious outcomes (events with no recorded light or sea state form their own "unknown" groups), and wrote a Python report generator that produces a monthly HTML report with KPIs and a statistical control limit (prior 24-month mean + 2 SD). A sample GitHub Actions workflow is included to schedule it for the 1st of each month.
 
-**Result.** Ro-Ro cargo ships have an 11.1% severe-outcome rate, about 2.7× the cargo average of 4.1%. Night/twilight (OR 2.2) and sea state 4+ (OR 2.5) significantly raise severity; vessel age, size and flag do not. Contact is the most frequent event (30%) and the top risk score. Five ports account for 42.5% of events. The control limit flagged 8 abnormal months, 3 of them in 2021, when events rose 62% over 2020.
+**Result.** Ro-Ro cargo ships have an 11.1% severe-outcome rate, about 2.7× the cargo average of 4.1%. Night/twilight accidents have 2.5× the odds of a severe outcome (p = 0.004). Sea state 4+ points the same way (OR 2.2) but is not statistically clear (p = 0.064); vessel age, size and flag show no clear effect. Contact is the most frequent event (30%) and the top risk score. Five ports account for 42.5% of events. The control limit flagged 8 abnormal months, 3 of them in 2021, when events rose 62% over 2020.
 
 ## KPIs (real numbers, from `outputs/kpis.json`)
 
@@ -45,9 +45,9 @@ Built only from public data: the UK Marine Accident Investigation Branch (MAIB) 
 | Most frequent event | Contact, 30.0% of events |
 | Most severe event type (n ≥ 30) | Fire / explosion, 11.9% serious |
 | Most severe ship type | Ro-Ro cargo, 11.1% serious (≈2.7× average) |
-| Night / twilight effect | Odds ratio 2.23 (95% CI 1.29–3.87) |
-| Sea state 4+ effect | Odds ratio 2.50 (95% CI 1.13–5.55) |
-| Occupational (crew) accident effect | Odds ratio 2.78 (95% CI 1.48–5.24) |
+| Night / twilight effect | Odds ratio 2.47 (95% CI 1.33–4.57) |
+| Sea state 4+ effect | Odds ratio 2.18 (95% CI 0.96–4.96), not significant at 5% |
+| Occupational (crew) accident effect | Odds ratio 2.84 (95% CI 1.50–5.38) |
 | Top port | Liverpool, 239 events |
 | Top-5 port concentration | 42.5% of events |
 | Non-UK flagged share | 87.0% |
@@ -87,5 +87,6 @@ reports/                         generated monthly reports
 
 - Source: UK Marine Accident Investigation Branch (MAIB) occurrence database, published on gov.uk under the Open Government Licence v3.0. The 2013–2021 workbook used here was taken from a public research repository (github.com/Jannda/Maritime-Risk) that compiled it from the MAIB release. To extend past 2021, download the newer MAIB data release from gov.uk and replace the file in `data/raw/`.
 - Counts are accidents reported to MAIB, not rates per voyage or per ship, because the data has no exposure (fleet size or port calls). The 2021 rise may partly reflect reporting changes.
-- The regression explains only a small part of severity (pseudo R² 0.04). Treat the odds ratios as risk signals, not predictions.
+- The regression explains only a small part of severity (pseudo R² 0.05). Treat the odds ratios as risk signals, not predictions.
+- Light or sea state is missing for many events. Using only the 861 events with both recorded, night/twilight stays significant (OR 2.8), sea state 4+ does not (OR 2.1), and the crew-accident effect is weaker (OR 1.9, p = 0.15).
 - Some records only give the month, so they are dated the 1st of that month.
