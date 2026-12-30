@@ -1,0 +1,45 @@
+/// Calendar, every day from 2013 to 2021. Marked as the date table.
+table Date
+	lineageTag: 351ee397-9975-5049-9a2b-27c231f83efb
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: d8e9476d-1b6a-52fb-af92-f057a55a07f6
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 7cb1c922-01c5-5826-aa55-023d1b9438ef
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: d440d09e-a129-5640-aa73-05523b5fde61
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Days = List.Dates(#date(2013, 1, 1), Duration.Days(#date(2021, 12, 31) - #date(2013, 1, 1)) + 1, #duration(1, 0, 0, 0)),
+				    Source = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    Year = Table.AddColumn(Source, "Year", each Date.Year([Date]), Int64.Type),
+				    MonthStart = Table.AddColumn(Year, "Month Start", each Date.StartOfMonth([Date]), type date)
+				in
+				    MonthStart
+
+	annotation PBI_ResultType = Table

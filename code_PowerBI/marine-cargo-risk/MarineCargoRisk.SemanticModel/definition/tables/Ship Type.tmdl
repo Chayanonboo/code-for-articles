@@ -1,0 +1,43 @@
+/// Cargo-ship groups.
+table 'Ship Type'
+	lineageTag: 63b07944-7a31-5aad-9a19-3b7e07d8ee46
+
+	column 'Ship Type'
+		dataType: string
+		isKey
+		lineageTag: 823e34cb-35af-525c-ad73-8778ce478b4b
+		summarizeBy: none
+		sourceColumn: Ship Type
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8927cb71-a4f2-5531-a2b7-d70a815c48d2
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Ship Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Ship Type" = type text, Order = Int64.Type],
+				        {
+				            {"General cargo", 1},
+				            {"Tanker", 2},
+				            {"Container ship", 3},
+				            {"Ro-Ro cargo", 4},
+				            {"Bulk carrier", 5},
+				            {"Other cargo", 6}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

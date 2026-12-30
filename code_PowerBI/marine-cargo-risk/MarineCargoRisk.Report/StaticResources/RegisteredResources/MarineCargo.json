@@ -1,0 +1,77 @@
+{
+  "name": "Marine cargo",
+  "dataColors": [
+    "#1F45D8",
+    "#C8321F",
+    "#7B808C",
+    "#008A17",
+    "#6A4CE2",
+    "#F2A600"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1A1C22",
+  "tableAccent": "#1F45D8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#D9D8D3"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 12,
+            "bold": true,
+            "fontColor": {
+              "solid": {
+                "color": "#1A1C22"
+              }
+            }
+          }
+        ],
+        "subTitle": [
+          {
+            "fontSize": 9,
+            "fontColor": {
+              "solid": {
+                "color": "#585C66"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F3F1"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

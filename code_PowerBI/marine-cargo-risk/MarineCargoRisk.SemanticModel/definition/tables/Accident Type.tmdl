@@ -1,0 +1,45 @@
+/// Accident types; the ones with fewer than 10 events are grouped.
+table 'Accident Type'
+	lineageTag: 7bbcb0ff-98ab-5909-8822-94b8a455db02
+
+	column 'Accident Type'
+		dataType: string
+		isKey
+		lineageTag: 53f4901d-59c2-591e-97a1-963a2510bdce
+		summarizeBy: none
+		sourceColumn: Accident Type
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 421ff702-e009-503e-9f48-17a5aaeea6c4
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Accident Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Accident Type" = type text, Order = Int64.Type],
+				        {
+				            {"Contact", 1},
+				            {"Damage / loss of equipment", 2},
+				            {"Occupational accident", 3},
+				            {"Loss of control", 4},
+				            {"Collision", 5},
+				            {"Grounding / stranding", 6},
+				            {"Fire / explosion", 7},
+				            {"Other (rare)", 8}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

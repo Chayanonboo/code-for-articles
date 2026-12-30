@@ -1,0 +1,40 @@
+/// Light at the time of the accident.
+table Light
+	lineageTag: eae56f11-47d8-5cdb-acd2-1d6c12417746
+
+	column Light
+		dataType: string
+		isKey
+		lineageTag: 10508707-9c80-5e99-bf34-d8de2838f455
+		summarizeBy: none
+		sourceColumn: Light
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e76f4f02-ca7a-5720-ad7d-92dcbcab528a
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Light = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Light = type text, Order = Int64.Type],
+				        {
+				            {"Daylight", 1},
+				            {"Night / twilight", 2},
+				            {"Not recorded", 3}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

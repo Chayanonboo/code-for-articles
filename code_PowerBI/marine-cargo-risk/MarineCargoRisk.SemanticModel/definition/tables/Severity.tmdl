@@ -1,0 +1,58 @@
+/// MAIB severity scale and the weight used in the risk score.
+table Severity
+	lineageTag: 9d54db82-7670-5919-bd88-d0ce08abcf2a
+
+	column Severity
+		dataType: string
+		isKey
+		lineageTag: 54360ebe-1edb-573e-8d03-039d92b64690
+		summarizeBy: none
+		sourceColumn: Severity
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weight
+		dataType: int64
+		formatString: 0
+		lineageTag: 00963f75-f81a-5a31-b377-abac25790f94
+		summarizeBy: none
+		sourceColumn: Weight
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Serious'
+		dataType: string
+		lineageTag: 975693f2-9f44-52e4-882d-76609cade848
+		summarizeBy: none
+		sourceColumn: Is Serious
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 50c208f6-341b-5ebb-8ff6-7ff7cf5dcbe0
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Severity = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Severity = type text, Weight = Int64.Type, #"Is Serious" = type text, Order = Int64.Type],
+				        {
+				            {"Marine incident", 1, "No", 1},
+				            {"Less serious", 2, "No", 2},
+				            {"Serious", 5, "Yes", 3},
+				            {"Very serious", 10, "Yes", 4}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

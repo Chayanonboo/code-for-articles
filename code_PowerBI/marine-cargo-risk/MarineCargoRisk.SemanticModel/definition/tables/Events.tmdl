@@ -1,0 +1,342 @@
+/// One row per cargo ship per accident. Source: UK MAIB, 2013-2021, cleaned in Python (code_Python/marine-cargo-risk).
+table Events
+	lineageTag: d759111b-0043-5ebd-a644-87c82d76fcb4
+
+	/// Vessel-level events. One accident with two cargo ships counts twice, as in the Python version.
+	measure Events =
+			COUNTROWS ( Events )
+		formatString: #,##0
+		displayFolder: 1 Core
+		lineageTag: df32caa7-28c3-51f2-a00c-58b4775df2f4
+
+	/// Events rated Serious or Very serious by MAIB.
+	measure 'Serious Events' =
+			CALCULATE ( [Events], KEEPFILTERS ( Severity[Is Serious] = "Yes" ) )
+			    + IF ( NOT ISBLANK ( [Events] ), 0 )
+		formatString: #,##0
+		displayFolder: 1 Core
+		lineageTag: c5bb12c8-e995-51fb-9a00-164e834113de
+
+	/// Share of events that were serious. Blank when there are no events.
+	measure 'Serious Rate' =
+			DIVIDE ( [Serious Events], [Events] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Core
+		lineageTag: 9a4259e0-f624-5be9-a76f-4c74b95ba90d
+
+	/// Benchmark: every cargo event 2013-2021, whatever is filtered.
+	measure 'Serious Rate All Cargo' =
+			CALCULATE ( [Serious Rate], ALL ( Events ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Core
+		lineageTag: 09b29101-a417-51f5-9d7e-3ea7f714fd91
+
+	/// How many times the benchmark the current selection is.
+	measure 'Rate vs All Cargo' =
+			DIVIDE ( [Serious Rate], [Serious Rate All Cargo] )
+		formatString: 0.0"x"
+		displayFolder: 1 Core
+		lineageTag: b59ef511-dc8b-54f7-8c40-baf952d95a7b
+
+	/// Lives lost on cargo ships.
+	measure 'Total Lives Lost' =
+			SUM ( Events[Lives Lost] )
+		formatString: #,##0
+		displayFolder: 1 Core
+		lineageTag: 96393398-3070-5579-8c43-3d93f8c8a148
+
+	/// Share of the events currently selected on the page.
+	measure 'Share of Events' =
+			DIVIDE ( [Events], CALCULATE ( [Events], ALLSELECTED () ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Core
+		lineageTag: eeb6ed50-3ee4-520a-a0b3-20ed3d881487
+
+	/// Average over the months selected, including months with no events.
+	measure 'Events per Month' =
+			DIVIDE ( [Events], COUNTROWS ( VALUES ( 'Date'[Month Start] ) ) )
+		formatString: #,##0.0
+		displayFolder: 2 Time
+		lineageTag: 13552809-19de-5ae9-84e2-e2db73ac0ec9
+
+	/// Average over the years selected.
+	measure 'Events per Year' =
+			DIVIDE ( [Events], COUNTROWS ( VALUES ( 'Date'[Year] ) ) )
+		formatString: #,##0.0
+		displayFolder: 2 Time
+		lineageTag: 617841ed-1c4c-50f0-9e2b-413f27b81c55
+
+	/// Last selected year against the year before it, even if that year is not selected.
+	measure 'Latest Year Change' =
+			VAR LatestYear = MAX ( 'Date'[Year] )
+			VAR LatestEvents = CALCULATE ( [Events], 'Date'[Year] = LatestYear )
+			VAR PreviousEvents = CALCULATE ( [Events], 'Date'[Year] = LatestYear - 1 )
+			RETURN
+			    IF ( NOT ISBLANK ( PreviousEvents ), DIVIDE ( LatestEvents - PreviousEvents, PreviousEvents ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Time
+		lineageTag: 4afa11f4-af68-5d4a-bd27-215582cc93f0
+
+	/// Mean + 2 standard deviations of the previous 24 months (at least 12 needed). Looks back past the year filter.
+	measure 'Control Limit' =
+			VAR ThisMonth = MAX ( 'Date'[Month Start] )
+			VAR PriorMonths =
+			    FILTER (
+			        ALL ( 'Date'[Month Start] ),
+			        'Date'[Month Start] < ThisMonth
+			            && 'Date'[Month Start] >= EDATE ( ThisMonth, -24 )
+			    )
+			VAR MonthlyEvents =
+			    ADDCOLUMNS (
+			        PriorMonths,
+			        "@Events",
+			            VAR PriorMonth = 'Date'[Month Start]
+			            RETURN
+			                CALCULATE (
+			                    [Events],
+			                    REMOVEFILTERS ( 'Date' ),
+			                    'Date'[Month Start] = PriorMonth
+			                ) + 0
+			    )
+			RETURN
+			    IF (
+			        HASONEVALUE ( 'Date'[Month Start] ) && COUNTROWS ( MonthlyEvents ) >= 12,
+			        AVERAGEX ( MonthlyEvents, [@Events] ) + 2 * STDEVX.S ( MonthlyEvents, [@Events] )
+			    )
+		formatString: #,##0.0
+		displayFolder: 3 Control limit
+		lineageTag: 0e5e3740-aa6b-5300-88d4-47386176c843
+
+	/// Events in a month that broke its control limit; blank otherwise. Draws the red points.
+	measure 'Flagged Month Events' =
+			VAR MonthEvents = [Events]
+			VAR LimitValue = [Control Limit]
+			RETURN
+			    IF ( NOT ISBLANK ( LimitValue ) && MonthEvents > LimitValue, MonthEvents )
+		formatString: #,##0
+		displayFolder: 3 Control limit
+		lineageTag: dc886afc-4f12-5263-a646-3fb724d24926
+
+	/// Number of selected months that broke their control limit.
+	measure 'Months Above Limit' =
+			COUNTROWS (
+			    FILTER ( VALUES ( 'Date'[Month Start] ), NOT ISBLANK ( [Flagged Month Events] ) )
+			) + 0
+		formatString: 0
+		displayFolder: 3 Control limit
+		lineageTag: 548e0df3-b941-5102-8ed7-f133194a8344
+
+	/// Marine incident 1, Less serious 2, Serious 5, Very serious 10.
+	measure 'Average Severity Weight' =
+			AVERAGEX ( Events, RELATED ( Severity[Weight] ) )
+		formatString: 0.00
+		displayFolder: 4 Risk score
+		lineageTag: 9fde55e0-1713-52c5-8e46-02a5397eff57
+
+	/// Frequency x severity: events per year times the average severity weight.
+	measure 'Risk Score' =
+			[Events per Year] * [Average Severity Weight]
+		formatString: #,##0.0
+		displayFolder: 4 Risk score
+		lineageTag: 76af15b7-5a92-5468-b666-79a2797d74d8
+
+	/// Marks rates that rest on fewer than five serious events.
+	measure 'Sample Note' =
+			IF (
+			    NOT ISBLANK ( [Events] ),
+			    IF ( [Serious Events] < 5, "Few cases, read with care", "" )
+			)
+		displayFolder: 4 Risk score
+		lineageTag: 5cf73922-26fb-5deb-95b2-3670c01d5d9d
+
+	/// Rank by events. Unnamed ports are left out.
+	measure 'Port Rank' =
+			VAR ThisPort = SELECTEDVALUE ( Events[Port] )
+			VAR NamedPorts =
+			    FILTER ( ALLSELECTED ( Events[Port] ), NOT ( Events[Port] IN { "Other", "Unknown" } ) )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( ThisPort )
+			            && NOT ( ThisPort IN { "Other", "Unknown" } )
+			            && NOT ISBLANK ( [Events] ),
+			        RANKX ( NamedPorts, [Events], , DESC )
+			    )
+		formatString: 0
+		displayFolder: 5 Ports
+		lineageTag: 0a421ddf-f67c-508f-9e72-ec69b2428b1b
+
+	/// Events for the ten busiest named ports; blank for the rest, so the chart hides them.
+	measure 'Top 10 Port Events' =
+			VAR ThisRank = [Port Rank]
+			RETURN
+			    IF ( NOT ISBLANK ( ThisRank ) && ThisRank <= 10, [Events] )
+		formatString: #,##0
+		displayFolder: 5 Ports
+		lineageTag: 39d0bcec-f9b5-51c9-903c-5d91a3c03151
+
+	/// Share of all selected events that happened in the five busiest named ports.
+	measure 'Top 5 Port Share' =
+			VAR NamedPorts =
+			    FILTER ( VALUES ( Events[Port] ), NOT ( Events[Port] IN { "Other", "Unknown" } ) )
+			VAR TopFive = TOPN ( 5, NamedPorts, [Events], DESC )
+			RETURN
+			    DIVIDE ( SUMX ( TopFive, [Events] ), [Events] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 Ports
+		lineageTag: 9cc00ae9-e2c2-56d3-96f0-bfd1ddb322f5
+
+	column 'Event ID'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 0c5dcd11-04fa-5673-840d-2587c31e2a9e
+		summarizeBy: none
+		sourceColumn: Event ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Occurrence ID'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d9504b40-6f90-5ae1-8135-69bff55fce56
+		summarizeBy: none
+		sourceColumn: Occurrence ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 1c5a908f-3081-56c1-bfb0-5deb579e4392
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ship Type'
+		dataType: string
+		isHidden
+		lineageTag: 48393d39-402d-5ff9-b418-b08d46255fa9
+		summarizeBy: none
+		sourceColumn: Ship Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Accident Type'
+		dataType: string
+		isHidden
+		lineageTag: 9f322df5-aae4-51de-a651-7b7983450cb5
+		summarizeBy: none
+		sourceColumn: Accident Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Severity
+		dataType: string
+		isHidden
+		lineageTag: 4f9dd003-c73b-5839-a41c-317214a71e76
+		summarizeBy: none
+		sourceColumn: Severity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Light
+		dataType: string
+		isHidden
+		lineageTag: aa08b682-c687-584d-80f8-5b69b4a6c0c7
+		summarizeBy: none
+		sourceColumn: Light
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sea State'
+		dataType: string
+		lineageTag: 482869b4-2cd7-5ab5-98d0-a766a4048b14
+		summarizeBy: none
+		sourceColumn: Sea State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Port
+		dataType: string
+		lineageTag: 2316df26-1404-587a-a4cf-8e79cc9e62bf
+		summarizeBy: none
+		sourceColumn: Port
+
+		annotation SummarizationSetBy = Automatic
+
+	column Flag
+		dataType: string
+		lineageTag: e493dd7c-9cb7-5732-8761-3b5900c30191
+		summarizeBy: none
+		sourceColumn: Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lives Lost'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 350dcc66-40ba-5388-9868-b4cb967240c9
+		summarizeBy: none
+		sourceColumn: Lives Lost
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Events = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				        Web.Contents(
+				            "https://raw.githubusercontent.com",
+				            [RelativePath = "Chayanonboo/code-for-articles/main/code_Python/marine-cargo-risk/data/processed/vessel_events.csv"]
+				        ),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				    ),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    CargoOnly = Table.SelectRows(Promoted, each [is_cargo] = "1"),
+				    Kept = Table.SelectColumns(
+				        CargoOnly,
+				        {"vessel_id", "occ_id", "date", "ship_l3", "event", "severity", "light", "sea_force", "port", "flag", "lives_lost"}
+				    ),
+				    // Empty CSV cells arrive as "", which would fail when typed as numbers
+				    EmptyToNull = Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, {"sea_force", "port", "lives_lost"}),
+				    Typed = Table.TransformColumnTypes(
+				        EmptyToNull,
+				        {{"vessel_id", Int64.Type}, {"occ_id", Int64.Type}, {"date", type date}, {"sea_force", type number}, {"lives_lost", type number}},
+				        "en-US"
+				    ),
+				    ShipType = Table.AddColumn(Typed, "Ship Type", each
+				        if List.Contains({"Chemical tanker", "Oil tanker", "Liquified gas tanker", "Tanker (liquid non-flammable)", "Combination carrier"}, [ship_l3]) then "Tanker"
+				        else if [ship_l3] = "Ro-ro cargo" then "Ro-Ro cargo"
+				        else if List.Contains({"General cargo", "Container ship", "Bulk carrier"}, [ship_l3]) then [ship_l3]
+				        else "Other cargo", type text),
+				    // Types with fewer than 10 cargo events are grouped, as in the Python version
+				    AccidentType = Table.AddColumn(ShipType, "Accident Type", each
+				        if [event] = "Grounding -> power" then "Grounding / stranding"
+				        else if List.Contains({"Contact", "Occupational accident", "Damage / loss of equipment", "Loss of control", "Collision", "Grounding / stranding", "Fire / explosion"}, [event]) then [event]
+				        else "Other (rare)", type text),
+				    // Missing light and sea state stay visible as their own group instead of counting as daylight or calm
+				    Light = Table.AddColumn(AccidentType, "Light Group", each
+				        if [light] = "Night" or [light] = "Twilight" then "Night / twilight"
+				        else if [light] = "Daylight" then "Daylight"
+				        else "Not recorded", type text),
+				    SeaState = Table.AddColumn(Light, "Sea State", each
+				        if [sea_force] = null then "Not recorded"
+				        else if [sea_force] >= 4 then "Sea state 4+"
+				        else "Sea state 0-3", type text),
+				    PortFilled = Table.ReplaceValue(SeaState, null, "Unknown", Replacer.ReplaceValue, {"port"}),
+				    LivesLost = Table.AddColumn(PortFilled, "Lives Lost", each if [lives_lost] = null then 0 else [lives_lost], Int64.Type),
+				    Removed = Table.RemoveColumns(LivesLost, {"ship_l3", "event", "light", "sea_force", "lives_lost"}),
+				    Renamed = Table.RenameColumns(
+				        Removed,
+				        {{"vessel_id", "Event ID"}, {"occ_id", "Occurrence ID"}, {"date", "Date"}, {"severity", "Severity"}, {"Light Group", "Light"}, {"port", "Port"}, {"flag", "Flag"}}
+				    )
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table

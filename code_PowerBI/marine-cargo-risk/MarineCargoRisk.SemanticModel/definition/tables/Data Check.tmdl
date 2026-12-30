@@ -1,0 +1,109 @@
+/// Figures published from the Python version, compared with the DAX measures on the Data checks page.
+table 'Data Check'
+	lineageTag: 5e98ff9c-eadb-5695-bc55-12b096132192
+
+	/// Figure from outputs/kpis.json and the published article.
+	measure 'Expected (Python)' =
+			SUM ( 'Data Check'[Expected] )
+		formatString: #,##0.0
+		displayFolder: Checks
+		lineageTag: 2517c108-2b0f-58c7-a407-1712c570ea9b
+
+	/// The same figure from this model. ALL ( Events ) clears every filter on the page first.
+	measure 'Actual (DAX)' =
+			VAR CheckNo = SELECTEDVALUE ( 'Data Check'[Check No] )
+			RETURN
+			    CALCULATE (
+			        SWITCH (
+			            CheckNo,
+			                1, [Events],
+			                2, DISTINCTCOUNT ( Events[Occurrence ID] ),
+			                3, [Serious Events],
+			                4, ROUND ( 100 * [Serious Rate], 1 ),
+			                5, ROUND ( 100 * CALCULATE ( [Serious Rate], 'Ship Type'[Ship Type] = "Ro-Ro cargo" ), 1 ),
+			                6, ROUND ( 100 * CALCULATE ( [Serious Rate], 'Ship Type'[Ship Type] = "Ro-Ro cargo", 'Accident Type'[Accident Type] = "Contact" ), 1 ),
+			                7, ROUND ( CALCULATE ( [Risk Score], 'Accident Type'[Accident Type] = "Contact" ), 1 ),
+			                8, [Months Above Limit],
+			                9, ROUND ( 100 * [Latest Year Change], 1 ),
+			                10, CALCULATE ( [Events], Events[Port] = "Liverpool" ),
+			                11, ROUND ( 100 * [Top 5 Port Share], 1 ),
+			                12, [Total Lives Lost]
+			        ),
+			        ALL ( Events )
+			    )
+		formatString: #,##0.0
+		displayFolder: Checks
+		lineageTag: f707dbf5-e8db-5420-953e-77314bb72a76
+
+	/// OK when both figures match after rounding.
+	measure Result =
+			IF (
+			    HASONEVALUE ( 'Data Check'[Check No] ),
+			    IF ( ABS ( [Expected (Python)] - [Actual (DAX)] ) < 0.05, "OK", "Different" )
+			)
+		displayFolder: Checks
+		lineageTag: f12d54d5-a1c0-58a4-95cb-78ca25281255
+
+	/// Shown on the Data checks page.
+	measure 'Checks Passed' =
+			VAR Passed = COUNTROWS ( FILTER ( VALUES ( 'Data Check'[Check No] ), [Result] = "OK" ) ) + 0
+			RETURN
+			    Passed & " of " & COUNTROWS ( 'Data Check' )
+		displayFolder: Checks
+		lineageTag: 04b6098b-d8a7-5d0c-af3d-2cd9f3503dc3
+
+	column 'Check No'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 7c1d0fc1-3bdd-585e-8671-01aa3d125163
+		summarizeBy: none
+		sourceColumn: Check No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Check
+		dataType: string
+		lineageTag: d4fdc946-04ab-5a5a-9265-eefef25b6a7d
+		summarizeBy: none
+		sourceColumn: Check
+		sortByColumn: 'Check No'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Expected
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		lineageTag: ffc30083-5598-5f22-977d-eac2d440338b
+		summarizeBy: none
+		sourceColumn: Expected
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Data Check' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Check No" = Int64.Type, Check = text, Expected = number],
+				        {
+				            {1, "Cargo-ship events", 1619},
+				            {2, "Distinct accidents", 1571},
+				            {3, "Serious or very serious events", 67},
+				            {4, "Serious rate, %", 4.1},
+				            {5, "Serious rate, Ro-Ro cargo, %", 11.1},
+				            {6, "Serious rate, contact on Ro-Ro, %", 14.0},
+				            {7, "Risk score, contact", 78.2},
+				            {8, "Months above the control limit", 8},
+				            {9, "2021 against 2020, %", 61.9},
+				            {10, "Events in Liverpool", 239},
+				            {11, "Top five ports, % of events", 42.5},
+				            {12, "Lives lost", 7}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

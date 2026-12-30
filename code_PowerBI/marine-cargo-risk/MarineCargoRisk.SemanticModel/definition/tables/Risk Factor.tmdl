@@ -1,0 +1,110 @@
+/// Odds ratios from the logistic regression in Python (src/analyze.py). Not calculated in Power BI, and not affected by filters.
+table 'Risk Factor'
+	lineageTag: 907d8a01-a367-5755-9222-99701643f51b
+
+	column Factor
+		dataType: string
+		lineageTag: e40613be-15f6-568d-9e43-b60ed7a394cd
+		summarizeBy: none
+		sourceColumn: Factor
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Odds Ratio'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 0adeaeee-d98d-5927-b04d-af0a132bfeb9
+		summarizeBy: none
+		sourceColumn: Odds Ratio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CI Low'
+		dataType: double
+		formatString: 0.00
+		lineageTag: b3c9e1d3-2a31-5d5e-8b3b-178f04521a20
+		summarizeBy: none
+		sourceColumn: CI Low
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CI High'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 7297ff8f-2722-5235-bd94-ccda73381ab7
+		summarizeBy: none
+		sourceColumn: CI High
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'P Value'
+		dataType: double
+		formatString: 0.000
+		lineageTag: f53fd347-68f4-5515-ab3f-52549d823614
+		summarizeBy: none
+		sourceColumn: P Value
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Clear Effect'
+		dataType: string
+		lineageTag: eebb5511-0618-5383-a81c-1b78e0cd9529
+		summarizeBy: none
+		sourceColumn: Clear Effect
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0977a323-fdd3-5b3e-ad03-36862f9288e8
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Risk Factor' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				        Web.Contents(
+				            "https://raw.githubusercontent.com",
+				            [RelativePath = "Chayanonboo/code-for-articles/main/code_Python/marine-cargo-risk/outputs/risk_factor_odds_ratios.csv"]
+				        ),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				    ),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // The first column is the unnamed index written by pandas
+				    Named = Table.RenameColumns(Promoted, {{Table.ColumnNames(Promoted){0}, "Code"}}),
+				    Typed = Table.TransformColumnTypes(
+				        Named,
+				        {{"odds_ratio", type number}, {"ci_low", type number}, {"ci_high", type number}, {"p_value", type number}},
+				        "en-US"
+				    ),
+				    Labels = #table(
+				        type table [Code = text, Factor = text, Order = Int64.Type],
+				        {
+				            {"occupational", "Crew (occupational) accident", 1},
+				            {"night", "Night / twilight", 2},
+				            {"rough_sea", "Sea state 4+ (1.25 m or higher)", 3},
+				            {"foreign_flag", "Non-UK flag", 4},
+				            {"old_vessel", "Vessel 20+ years old", 5},
+				            {"large_vessel", "Vessel 10,000 GT or larger", 6}
+				        }
+				    ),
+				    // Inner join drops the two "unknown" control terms
+				    Joined = Table.NestedJoin(Typed, {"Code"}, Labels, {"Code"}, "Label", JoinKind.Inner),
+				    Expanded = Table.ExpandTableColumn(Joined, "Label", {"Factor", "Order"}),
+				    ClearEffect = Table.AddColumn(Expanded, "Clear Effect", each if [p_value] < 0.05 then "Yes" else "Not clear", type text),
+				    Renamed = Table.RenameColumns(
+				        ClearEffect,
+				        {{"odds_ratio", "Odds Ratio"}, {"ci_low", "CI Low"}, {"ci_high", "CI High"}, {"p_value", "P Value"}}
+				    ),
+				    Final = Table.SelectColumns(Renamed, {"Factor", "Odds Ratio", "CI Low", "CI High", "P Value", "Clear Effect", "Order"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table

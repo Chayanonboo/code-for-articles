@@ -1,0 +1,19 @@
+relationship 07c5c95a-e7cf-56b4-ba3c-cac84cc931df
+	fromColumn: Events.Date
+	toColumn: Date.Date
+
+relationship 1e8ef09d-db46-5546-b9d1-98e35ea2cd34
+	fromColumn: Events.'Ship Type'
+	toColumn: 'Ship Type'.'Ship Type'
+
+relationship 04f49563-2dd7-5dc6-a95e-92460ab45f8c
+	fromColumn: Events.'Accident Type'
+	toColumn: 'Accident Type'.'Accident Type'
+
+relationship 396feae8-6a4a-5989-98bf-1fa4d152b3d5
+	fromColumn: Events.Light
+	toColumn: Light.Light
+
+relationship 0925623c-2a00-5860-a265-309673bd1aae
+	fromColumn: Events.Severity
+	toColumn: Severity.Severity
