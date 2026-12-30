@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
-  "name": "b492f35299c55e119c00",
-  "displayName": "Risk matrix",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}

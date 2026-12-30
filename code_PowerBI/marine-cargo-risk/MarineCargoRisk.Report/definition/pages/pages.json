@@ -1,10 +1,10 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
   "pageOrder": [
-    "2b9127c081e4509990a1",
-    "b492f35299c55e119c00",
-    "d6726e0901075c958541",
-    "0de817cf15dc5ca6aa94"
+    "overview",
+    "risk",
+    "ports",
+    "checks"
   ],
-  "activePageName": "2b9127c081e4509990a1"
+  "activePageName": "overview"
 }

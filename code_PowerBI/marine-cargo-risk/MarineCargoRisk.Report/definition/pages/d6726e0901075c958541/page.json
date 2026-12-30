@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.4.0/schema.json",
-  "name": "d6726e0901075c958541",
-  "displayName": "Ports and conditions",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}

@@ -1,0 +1,210 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "risk_tb",
+  "position": {
+    "x": 24,
+    "y": 458,
+    "z": 20000,
+    "height": 250,
+    "width": 1232,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Accident Type"
+                    }
+                  },
+                  "Property": "Accident Type"
+                }
+              },
+              "queryRef": "Accident Type.Accident Type",
+              "nativeQueryRef": "Accident Type",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Events"
+                }
+              },
+              "queryRef": "Events.Events",
+              "nativeQueryRef": "Events"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Events per Year"
+                }
+              },
+              "queryRef": "Events.Events per Year",
+              "nativeQueryRef": "Events per Year",
+              "displayName": "Events per year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Serious Events"
+                }
+              },
+              "queryRef": "Events.Serious Events",
+              "nativeQueryRef": "Serious Events",
+              "displayName": "Serious events"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Serious Rate"
+                }
+              },
+              "queryRef": "Events.Serious Rate",
+              "nativeQueryRef": "Serious Rate",
+              "displayName": "Serious rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Average Severity Weight"
+                }
+              },
+              "queryRef": "Events.Average Severity Weight",
+              "nativeQueryRef": "Average Severity Weight",
+              "displayName": "Average weight"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Risk Score"
+                }
+              },
+              "queryRef": "Events.Risk Score",
+              "nativeQueryRef": "Risk Score",
+              "displayName": "Risk score"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Total Lives Lost"
+                }
+              },
+              "queryRef": "Events.Total Lives Lost",
+              "nativeQueryRef": "Total Lives Lost",
+              "displayName": "Lives lost"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Sample Note"
+                }
+              },
+              "queryRef": "Events.Sample Note",
+              "nativeQueryRef": "Sample Note",
+              "displayName": "Note"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Events"
+                  }
+                },
+                "Property": "Risk Score"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The same figures as a table'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of accident types with frequency, severity and risk score'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
