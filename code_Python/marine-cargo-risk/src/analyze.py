@@ -47,12 +47,16 @@ def model(c):
     m = c.copy()
     m["night"] = m["light"].isin(["Night", "Twilight"]).astype(int)
     m["rough_sea"] = (m["sea_force"] >= 4).astype(int)  # Douglas 4+ = moderate (1.25 m) or worse
+    # Light and sea state are often not recorded. Give those rows their own flag, so that
+    # night is compared with known daylight and rough sea with known calmer sea.
+    m["light_unknown"] = (~m["light"].isin(["Night", "Twilight", "Daylight"])).astype(int)
+    m["sea_unknown"] = m["sea_force"].isna().astype(int)
     m["old_vessel"] = (m["vessel_age"] >= 20).astype(int)
     m["large_vessel"] = (m["gt"] >= 10000).astype(int)
     m["foreign_flag"] = m["flag"].eq("Non-UK").astype(int)
     m["occupational"] = m["event"].eq("Occupational accident").astype(int)
     m = m.dropna(subset=["vessel_age", "gt"])
-    f = "serious_plus ~ night + rough_sea + old_vessel + large_vessel + foreign_flag + occupational"
+    f = "serious_plus ~ night + light_unknown + rough_sea + sea_unknown + old_vessel + large_vessel + foreign_flag + occupational"
     res = smf.logit(f, data=m).fit(disp=0)
     ci = np.exp(res.conf_int())
     tab = pd.DataFrame({"odds_ratio": np.exp(res.params), "ci_low": ci[0], "ci_high": ci[1], "p_value": res.pvalues}).drop("Intercept")
@@ -103,7 +107,7 @@ def charts(c, monthly, rm, ships, ports, orr, n_model):
     # 5 odds ratios
     labels = {"night": "Night / twilight", "rough_sea": "Sea state 4+ (>=1.25 m)", "old_vessel": "Vessel age 20+ yrs",
               "large_vessel": "Large vessel (>=10,000 GT)", "foreign_flag": "Non-UK flag", "occupational": "Occupational (crew) accident"}
-    o = orr.rename(index=labels).sort_values("odds_ratio")
+    o = orr.drop(["light_unknown", "sea_unknown"]).rename(index=labels).sort_values("odds_ratio")
     fig, ax = plt.subplots(figsize=(7.5, 3.4))
     y = range(len(o))
     sig = o["p_value"] < .05

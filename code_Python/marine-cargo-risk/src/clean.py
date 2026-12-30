@@ -80,7 +80,8 @@ def main(raw=RAW):
         df[c] = pd.to_numeric(df[c], errors="coerce")
     df.loc[(df["year_built"] < 1900) | (df["year_built"] > 2022), "year_built"] = pd.NA
     df["vessel_age"] = df["year"] - df["year_built"]
-    df["sea_force"] = pd.to_numeric(df["sea_state"].astype(str).str.extract(r"^(\d)")[0], errors="coerce")
+    # real codes look like "0 - Calm glassy"; a bare "0" is an empty field, not a calm sea
+    df["sea_force"] = pd.to_numeric(df["sea_state"].astype(str).str.extract(r"^(\d)\s*-")[0], errors="coerce")
     df["is_cargo"] = df["ship_l1"].eq("Cargo ship").astype(int)
 
     # one row per occurrence x vessel (the sheet also repeats rows per injured person)
