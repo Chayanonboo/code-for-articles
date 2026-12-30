@@ -16,7 +16,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 3049,2018-04-10,2018-04,2018,Casualty with a ship,Serious,Contact,Glasgow,Daylight,3.0,1,0.0,0.0,1,1
 3051,2018-04-04,2018-04,2018,Occupational accident,Marine incident,Occupational accident,Looe,Daylight,3.0,0,0.0,0.0,1,0
 3061,2018-04-07,2018-04,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Ellesmere Port,Unknown,,0,0.0,0.0,1,0
-3064,2017-12-29,2017-12,2017,Casualty with a ship,Less serious,Loss of control,Tilbury,0,0.0,1,0.0,0.0,1,0
+3064,2017-12-29,2017-12,2017,Casualty with a ship,Less serious,Loss of control,Tilbury,0,,1,0.0,0.0,1,0
 3067,2018-03-08,2018-03,2018,Occupational accident,Marine incident,Occupational accident,Montrose,Daylight,1.0,0,0.0,0.0,1,0
 3068,2018-02-22,2018-02,2018,Casualty with a ship,Less serious,Contact,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
 3070,2018-04-16,2018-04,2018,Occupational accident,Less serious,Occupational accident,Birkenhead,Daylight,2.0,0,0.0,1.0,1,0
@@ -27,7 +27,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 3089,2018-04-20,2018-04,2018,Occupational accident,Less serious,Occupational accident,London,Daylight,2.0,0,0.0,1.0,1,0
 3091,2018-04-23,2018-04,2018,Casualty with a ship,Very serious,Fire / explosion,Neyland,Night,,0,0.0,0.0,1,1
 3095,2018-04-18,2018-04,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,Daylight,0.0,1,0.0,1.0,1,0
-3096,2018-04-18,2018-04,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,0.0,1,0.0,0.0,1,0
+3096,2018-04-18,2018-04,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,,1,0.0,0.0,1,0
 3097,2018-04-21,2018-04,2018,Casualty with a ship,Less serious,Grounding / stranding,Yarmouth,Daylight,3.0,0,0.0,0.0,1,0
 3098,2018-04-22,2018-04,2018,Casualty with a ship,Less serious,Collision,Cowes,Daylight,4.0,0,0.0,1.0,2,0
 3099,2018-04-18,2018-04,2018,Casualty with a ship,Marine incident,Grounding / stranding,Portsmouth,Night,0.0,0,0.0,0.0,1,0
@@ -103,123 +103,123 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 3363,2018-06-16,2018-06,2018,Occupational accident,Less serious,Occupational accident,Looe,Daylight,4.0,0,0.0,1.0,1,0
 3364,2018-06-20,2018-06,2018,Casualty with a ship,Less serious,Loss of control,Goole,Unknown,,1,0.0,0.0,1,0
 3367,2018-06-15,2018-06,2018,Casualty with a ship,Marine incident,Loss of control,Larne,Night,2.0,0,0.0,0.0,1,0
-3374,2018-10-02,2018-10,2018,Casualty with a ship,Less serious,Grounding / stranding,0,0,0.0,0,0.0,0.0,1,0
-3378,2018-08-10,2018-08,2018,Casualty with a ship,Less serious,Collision,Maldon,0,0.0,0,0.0,0.0,2,0
+3374,2018-10-02,2018-10,2018,Casualty with a ship,Less serious,Grounding / stranding,0,0,,0,0.0,0.0,1,0
+3378,2018-08-10,2018-08,2018,Casualty with a ship,Less serious,Collision,Maldon,0,,0,0.0,0.0,2,0
 3380,2018-10-02,2018-10,2018,Casualty with a ship,Less serious,Contact,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
-3381,2018-08-19,2018-08,2018,Casualty with a ship,Less serious,Contact,Hull,0,0.0,0,0.0,0.0,1,0
+3381,2018-08-19,2018-08,2018,Casualty with a ship,Less serious,Contact,Hull,0,,0,0.0,0.0,1,0
 3382,2018-10-04,2018-10,2018,Occupational accident,Less serious,Occupational accident,Cromarty,Daylight,3.0,0,0.0,2.0,1,0
 3383,2018-07-27,2018-07,2018,Casualty with a ship,Less serious,Contact,Kilroot,Daylight,2.0,1,0.0,0.0,1,0
 3384,2018-10-03,2018-10,2018,Casualty with a ship,Marine incident,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
 3385,2018-09-07,2018-09,2018,Casualty with a ship,Less serious,Floating object,Cromarty,Daylight,2.0,0,0.0,0.0,2,0
 3388,2018-10-07,2018-10,2018,Casualty with a ship,Less serious,Grounding / stranding,Manchester,Night,0.0,1,0.0,0.0,1,0
-3395,2018-10-08,2018-10,2018,Occupational accident,Serious,Occupational accident,Plymouth,0,0.0,0,0.0,2.0,1,1
+3395,2018-10-08,2018-10,2018,Occupational accident,Serious,Occupational accident,Plymouth,0,,0,0.0,2.0,1,1
 3403,2018-10-10,2018-10,2018,Casualty with a ship,Marine incident,Contact,Ipswich,Unknown,,1,0.0,0.0,1,0
-3408,2018-10-05,2018-10,2018,Casualty with a ship,Less serious,Loss of control,Scarborough,0,0.0,0,0.0,0.0,1,0
+3408,2018-10-05,2018-10,2018,Casualty with a ship,Less serious,Loss of control,Scarborough,0,,0,0.0,0.0,1,0
 3410,2018-10-10,2018-10,2018,Occupational accident,Less serious,Occupational accident,Lymington,Night,0.0,0,0.0,1.0,1,0
-3417,2018-10-14,2018-10,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Portland,0,0.0,0,0.0,0.0,1,0
+3417,2018-10-14,2018-10,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Portland,0,,0,0.0,0.0,1,0
 3427,2018-10-19,2018-10,2018,Casualty with a ship,Serious,Loss of control,Littlehampton,Daylight,,0,0.0,6.0,1,1
 3433,2018-10-19,2018-10,2018,Occupational accident,Less serious,Occupational accident,Felixstowe,Daylight,2.0,1,0.0,1.0,1,0
 3435,2018-10-21,2018-10,2018,Casualty with a ship,Very serious,Collision,Cowes,Unknown,,0,0.0,0.0,2,1
 3436,2018-10-19,2018-10,2018,Casualty with a ship,Marine incident,Fire / explosion,Lerwick,Daylight,1.0,0,0.0,0.0,1,0
-3439,2018-10-22,2018-10,2018,Casualty with a ship,Marine incident,Contact,Cairnryan,0,0.0,0,0.0,0.0,1,0
+3439,2018-10-22,2018-10,2018,Casualty with a ship,Marine incident,Contact,Cairnryan,0,,0,0.0,0.0,1,0
 3445,2018-10-24,2018-10,2018,Casualty with a ship,Serious,Collision,Purfleet,Daylight,1.0,1,0.0,0.0,2,1
-3449,2018-10-23,2018-10,2018,Casualty with a ship,Less serious,Grounding / stranding,Teignmouth,0,0.0,1,0.0,0.0,1,0
-3460,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,Stornoway,0,0.0,0,0.0,1.0,1,0
+3449,2018-10-23,2018-10,2018,Casualty with a ship,Less serious,Grounding / stranding,Teignmouth,0,,1,0.0,0.0,1,0
+3460,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,Stornoway,0,,0,0.0,1.0,1,0
 3463,2018-10-28,2018-10,2018,Casualty with a ship,Marine incident,Contact,Portland,Daylight,2.0,0,0.0,0.0,1,0
 3464,2018-10-28,2018-10,2018,Casualty with a ship,Serious,Contact,Tilbury,Night,1.0,1,0.0,0.0,1,1
 3466,2018-10-30,2018-10,2018,Casualty with a ship,Less serious,Loss of control,Montrose,Twilight,4.0,0,0.0,0.0,1,0
-3468,2018-10-28,2018-10,2018,Casualty with a ship,Less serious,Contact,Bristol,0,0.0,0,0.0,0.0,1,0
+3468,2018-10-28,2018-10,2018,Casualty with a ship,Less serious,Contact,Bristol,0,,0,0.0,0.0,1,0
 3479,2018-10-31,2018-10,2018,Casualty with a ship,Marine incident,Grounding / stranding,Leith,Daylight,2.0,0,0.0,0.0,1,0
 3481,2018-10-26,2018-10,2018,Casualty with a ship,Less serious,Contact,Birkenhead,Daylight,2.0,0,0.0,0.0,1,0
-3483,2018-08-17,2018-08,2018,Occupational accident,Marine incident,Occupational accident,Lowestoft,0,0.0,0,0.0,0.0,1,0
+3483,2018-08-17,2018-08,2018,Occupational accident,Marine incident,Occupational accident,Lowestoft,0,,0,0.0,0.0,1,0
 3485,2018-10-28,2018-10,2018,Occupational accident,Less serious,Occupational accident,Belfast,Night,0.0,0,0.0,1.0,1,0
-3494,2018-11-04,2018-11,2018,Casualty with a ship,Less serious,Collision,Hull,0,0.0,0,0.0,0.0,2,0
+3494,2018-11-04,2018-11,2018,Casualty with a ship,Less serious,Collision,Hull,0,,0,0.0,0.0,2,0
 3503,2018-11-06,2018-11,2018,Casualty with a ship,Marine incident,Loss of control,Belfast,Daylight,2.0,1,0.0,0.0,1,0
-3504,2018-11-06,2018-11,2018,Casualty with a ship,Marine incident,Loss of control,Aberdeen,0,0.0,0,0.0,0.0,1,0
-3505,2018-11-07,2018-11,2018,Casualty with a ship,Marine incident,Fire / explosion,Macduff,0,0.0,0,0.0,0.0,1,0
+3504,2018-11-06,2018-11,2018,Casualty with a ship,Marine incident,Loss of control,Aberdeen,0,,0,0.0,0.0,1,0
+3505,2018-11-07,2018-11,2018,Casualty with a ship,Marine incident,Fire / explosion,Macduff,0,,0,0.0,0.0,1,0
 3508,2018-09-04,2018-09,2018,Casualty with a ship,Less serious,Loss of control,Dartford,Daylight,1.0,0,0.0,0.0,1,0
-3509,2018-10-28,2018-10,2018,Casualty with a ship,Less serious,Loss of control,Milford Haven,0,0.0,0,0.0,0.0,1,0
-3511,2018-11-08,2018-11,2018,Casualty with a ship,Marine incident,Loss of control,Milford Haven,0,0.0,1,0.0,0.0,1,0
-3513,2018-11-09,2018-11,2018,Casualty with a ship,Less serious,Contact,Newport,0,0.0,1,0.0,0.0,1,0
+3509,2018-10-28,2018-10,2018,Casualty with a ship,Less serious,Loss of control,Milford Haven,0,,0,0.0,0.0,1,0
+3511,2018-11-08,2018-11,2018,Casualty with a ship,Marine incident,Loss of control,Milford Haven,0,,1,0.0,0.0,1,0
+3513,2018-11-09,2018-11,2018,Casualty with a ship,Less serious,Contact,Newport,0,,1,0.0,0.0,1,0
 3517,2018-08-09,2018-08,2018,Occupational accident,Less serious,Occupational accident,Heysham,Daylight,1.0,1,0.0,1.0,1,0
 3522,2018-07-15,2018-07,2018,Occupational accident,Less serious,Occupational accident,Tynemouth,Daylight,3.0,0,0.0,1.0,1,0
 3523,2018-08-13,2018-08,2018,Casualty with a ship,Marine incident,Loss of control,Liverpool,Night,2.0,1,0.0,0.0,1,0
 3528,2018-08-29,2018-08,2018,Casualty with a ship,Marine incident,Loss of control,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
 3530,2018-08-28,2018-08,2018,Casualty with a ship,Marine incident,Contact,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
 3533,2018-08-22,2018-08,2018,Casualty with a ship,Marine incident,Contact,Barry Dock,Unknown,,0,0.0,0.0,1,0
-3542,2018-07-19,2018-07,2018,Occupational accident,Less serious,Occupational accident,Northfleet,0,0.0,0,0.0,1.0,1,0
-3548,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,South Queensferry,0,0.0,0,0.0,1.0,1,0
-3552,2018-08-12,2018-08,2018,Casualty with a ship,Less serious,Contact,Shoreham,0,0.0,1,0.0,0.0,1,0
-3553,2018-08-09,2018-08,2018,Occupational accident,Less serious,Occupational accident,Ullapool,0,0.0,0,0.0,1.0,1,0
-3554,2018-08-14,2018-08,2018,Occupational accident,Very serious,Occupational accident,Fraserburgh,0,0.0,0,1.0,0.0,1,1
-3556,2018-09-08,2018-09,2018,Casualty with a ship,Less serious,Collision,Poole,0,0.0,0,0.0,0.0,2,0
-3558,2018-10-01,2018-10,2018,Casualty with a ship,Marine incident,Contact,Edinburgh,0,0.0,0,0.0,0.0,1,0
+3542,2018-07-19,2018-07,2018,Occupational accident,Less serious,Occupational accident,Northfleet,0,,0,0.0,1.0,1,0
+3548,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,South Queensferry,0,,0,0.0,1.0,1,0
+3552,2018-08-12,2018-08,2018,Casualty with a ship,Less serious,Contact,Shoreham,0,,1,0.0,0.0,1,0
+3553,2018-08-09,2018-08,2018,Occupational accident,Less serious,Occupational accident,Ullapool,0,,0,0.0,1.0,1,0
+3554,2018-08-14,2018-08,2018,Occupational accident,Very serious,Occupational accident,Fraserburgh,0,,0,1.0,0.0,1,1
+3556,2018-09-08,2018-09,2018,Casualty with a ship,Less serious,Collision,Poole,0,,0,0.0,0.0,2,0
+3558,2018-10-01,2018-10,2018,Casualty with a ship,Marine incident,Contact,Edinburgh,0,,0,0.0,0.0,1,0
 3563,2018-09-03,2018-09,2018,Occupational accident,Less serious,Occupational accident,Immingham,Night,1.0,1,0.0,1.0,1,0
 3564,2018-09-09,2018-09,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Dover,Daylight,1.0,1,0.0,0.0,1,0
 3570,2018-08-30,2018-08,2018,Occupational accident,Less serious,Occupational accident,Workington,Unknown,0.0,0,0.0,1.0,1,0
-3573,2018-08-17,2018-08,2018,Casualty with a ship,Marine incident,Loss of control,Falmouth,0,0.0,0,0.0,0.0,1,0
-3590,2018-07-19,2018-07,2018,Occupational accident,Less serious,Occupational accident,Plymouth,0,0.0,0,0.0,1.0,1,0
-3601,2018-08-18,2018-08,2018,Casualty with a ship,Marine incident,Contact,Liverpool,0,0.0,1,0.0,0.0,1,0
-3620,2018-09-19,2018-09,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Greenock,0,0.0,0,0.0,0.0,1,0
+3573,2018-08-17,2018-08,2018,Casualty with a ship,Marine incident,Loss of control,Falmouth,0,,0,0.0,0.0,1,0
+3590,2018-07-19,2018-07,2018,Occupational accident,Less serious,Occupational accident,Plymouth,0,,0,0.0,1.0,1,0
+3601,2018-08-18,2018-08,2018,Casualty with a ship,Marine incident,Contact,Liverpool,0,,1,0.0,0.0,1,0
+3620,2018-09-19,2018-09,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Greenock,0,,0,0.0,0.0,1,0
 3634,2018-09-22,2018-09,2018,Casualty with a ship,Marine incident,Contact,Milford Haven,Daylight,,1,0.0,0.0,1,0
-3635,2018-09-21,2018-09,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Avonmouth,0,0.0,1,0.0,0.0,1,0
+3635,2018-09-21,2018-09,2018,Casualty with a ship,Less serious,Damage / loss of equipment,Avonmouth,0,,1,0.0,0.0,1,0
 3636,2018-09-13,2018-09,2018,Casualty with a ship,Less serious,Grounding / stranding,Bridgwater,Night,0.0,0,0.0,0.0,1,0
 3640,2018-09-16,2018-09,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Daylight,3.0,1,0.0,0.0,3,0
-3642,2018-09-25,2018-09,2018,Casualty with a ship,Less serious,Collision,Southampton,0,0.0,1,0.0,0.0,2,0
-3645,2018-09-18,2018-09,2018,Casualty with a ship,Marine incident,Collision,Southampton,0,0.0,0,0.0,0.0,2,0
-3647,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,Falmouth,0,0.0,0,0.0,1.0,1,0
+3642,2018-09-25,2018-09,2018,Casualty with a ship,Less serious,Collision,Southampton,0,,1,0.0,0.0,2,0
+3645,2018-09-18,2018-09,2018,Casualty with a ship,Marine incident,Collision,Southampton,0,,0,0.0,0.0,2,0
+3647,2018-08-14,2018-08,2018,Occupational accident,Less serious,Occupational accident,Falmouth,0,,0,0.0,1.0,1,0
 3648,2018-09-25,2018-09,2018,Occupational accident,Less serious,Occupational accident,Scarborough,Daylight,4.0,0,0.0,1.0,1,0
 3651,2018-09-27,2018-09,2018,Casualty with a ship,Less serious,Collision,Cowes,Night,,0,0.0,0.0,2,0
 3652,2018-09-26,2018-09,2018,Occupational accident,Less serious,Occupational accident,Middlesbrough,Daylight,3.0,0,0.0,1.0,1,0
-3659,2018-09-16,2018-09,2018,Occupational accident,Less serious,Occupational accident,Southampton,0,0.0,0,0.0,1.0,1,0
+3659,2018-09-16,2018-09,2018,Occupational accident,Less serious,Occupational accident,Southampton,0,,0,0.0,1.0,1,0
 3662,2018-09-29,2018-09,2018,Casualty with a ship,Marine incident,Fire / explosion,Peterhead,Daylight,1.0,0,0.0,0.0,1,0
 3669,2018-10-28,2018-10,2018,Casualty with a ship,Marine incident,Fire / explosion,Barrow in Furness,Night,0.0,1,0.0,0.0,1,0
-3670,2018-11-09,2018-11,2018,Casualty with a ship,Less serious,Collision,Dartmouth,0,0.0,0,0.0,0.0,2,0
+3670,2018-11-09,2018-11,2018,Casualty with a ship,Less serious,Collision,Dartmouth,0,,0,0.0,0.0,2,0
 3676,2018-11-08,2018-11,2018,Casualty with a ship,Less serious,Fire / explosion,Poole,Daylight,0.0,0,0.0,0.0,1,0
 3677,2018-11-08,2018-11,2018,Casualty with a ship,Marine incident,Contact,Swansea,Unknown,,1,0.0,0.0,1,0
-3679,2018-11-09,2018-11,2018,Casualty with a ship,Marine incident,Collision,Liverpool,0,0.0,0,0.0,0.0,2,0
+3679,2018-11-09,2018-11,2018,Casualty with a ship,Marine incident,Collision,Liverpool,0,,0,0.0,0.0,2,0
 3686,2018-11-12,2018-11,2018,Casualty with a ship,Less serious,Damage / loss of equipment,London,Night,0.0,0,0.0,0.0,1,0
-3700,2018-11-09,2018-11,2018,Occupational accident,Less serious,Occupational accident,Hull,0,0.0,1,0.0,1.0,1,0
-3701,2018-11-03,2018-11,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Lymington,0,0.0,0,0.0,0.0,1,0
+3700,2018-11-09,2018-11,2018,Occupational accident,Less serious,Occupational accident,Hull,0,,1,0.0,1.0,1,0
+3701,2018-11-03,2018-11,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Lymington,0,,0,0.0,0.0,1,0
 3709,2018-11-16,2018-11,2018,Occupational accident,Less serious,Occupational accident,Dover,Daylight,,0,0.0,1.0,1,0
-3712,2018-10-28,2018-10,2018,Occupational accident,Less serious,Occupational accident,Belfast,0,0.0,0,0.0,1.0,1,0
-3714,2018-11-20,2018-11,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,0.0,0,0.0,1.0,1,0
-3716,2018-11-19,2018-11,2018,Occupational accident,Less serious,Occupational accident,Belfast,0,0.0,0,0.0,0.0,1,0
-3719,2018-11-20,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Milford Haven,0,0.0,1,0.0,0.0,1,0
-3720,2018-11-18,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Moelfre Roads,0,0.0,0,0.0,0.0,1,0
+3712,2018-10-28,2018-10,2018,Occupational accident,Less serious,Occupational accident,Belfast,0,,0,0.0,1.0,1,0
+3714,2018-11-20,2018-11,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,,0,0.0,1.0,1,0
+3716,2018-11-19,2018-11,2018,Occupational accident,Less serious,Occupational accident,Belfast,0,,0,0.0,0.0,1,0
+3719,2018-11-20,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Milford Haven,0,,1,0.0,0.0,1,0
+3720,2018-11-18,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Moelfre Roads,0,,0,0.0,0.0,1,0
 3722,2018-11-21,2018-11,2018,Casualty with a ship,Less serious,Grounding / stranding,Brighton,Daylight,3.0,0,0.0,0.0,1,0
 3724,2018-11-01,2018-11,2018,Occupational accident,Less serious,Occupational accident,Braefoot Bay,Night,0.0,1,0.0,0.0,1,0
-3726,2018-11-21,2018-11,2018,Casualty with a ship,Less serious,Grounding / stranding,Heysham,0,0.0,1,0.0,0.0,1,0
+3726,2018-11-21,2018-11,2018,Casualty with a ship,Less serious,Grounding / stranding,Heysham,0,,1,0.0,0.0,1,0
 3731,2018-02-09,2018-02,2018,Casualty with a ship,Marine incident,Contact,Grangemouth,Night,1.0,1,0.0,0.0,1,0
 3733,2018-05-04,2018-05,2018,Occupational accident,Serious,Occupational accident,Hull,Daylight,,1,0.0,0.0,1,1
-3735,2018-11-23,2018-11,2018,Casualty with a ship,Less serious,Grounding / stranding,London,0,0.0,1,0.0,0.0,1,0
+3735,2018-11-23,2018-11,2018,Casualty with a ship,Less serious,Grounding / stranding,London,0,,1,0.0,0.0,1,0
 3742,2018-11-26,2018-11,2018,Casualty with a ship,Less serious,Contact,Tilbury,Night,0.0,1,0.0,0.0,1,0
 3743,2018-11-24,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Fishguard,Night,2.0,0,0.0,0.0,1,0
-3744,2018-09-02,2018-09,2018,Casualty with a ship,Less serious,Collision,Plymouth,0,0.0,0,0.0,1.0,2,0
+3744,2018-09-02,2018-09,2018,Casualty with a ship,Less serious,Collision,Plymouth,0,,0,0.0,1.0,2,0
 3745,2018-11-25,2018-11,2018,Casualty with a ship,Less serious,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
 3751,2018-11-29,2018-11,2018,Occupational accident,Less serious,Occupational accident,Barrow in Furness,Night,0.0,0,0.0,1.0,1,0
-3752,2018-11-28,2018-11,2018,Casualty with a ship,Marine incident,Contact,Liverpool,0,0.0,1,0.0,0.0,1,0
+3752,2018-11-28,2018-11,2018,Casualty with a ship,Marine incident,Contact,Liverpool,0,,1,0.0,0.0,1,0
 3754,2018-11-29,2018-11,2018,Occupational accident,Less serious,Occupational accident,Teesport,Daylight,2.0,1,0.0,1.0,1,0
 3757,2018-11-26,2018-11,2018,Occupational accident,Less serious,Occupational accident,Portsmouth,Twilight,2.0,0,0.0,1.0,1,0
-3764,2018-11-30,2018-11,2018,Casualty with a ship,Marine incident,Contact,Dundee,0,0.0,1,0.0,0.0,1,0
-3767,2018-12-21,2018-12,2018,Occupational accident,Very serious,Occupational accident,Beaumaris,0,0.0,0,1.0,0.0,1,1
-3771,2018-11-24,2018-11,2018,Casualty with a ship,Marine incident,Grounding / stranding,0,0,0.0,0,0.0,0.0,1,0
-3774,2018-11-20,2018-11,2018,Occupational accident,Serious,Occupational accident,London,0,0.0,1,0.0,0.0,1,1
-3778,2018-11-30,2018-11,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,0.0,1,0.0,0.0,2,0
-3780,2018-12-01,2018-12,2018,Casualty with a ship,Less serious,Contact,Liverpool,0,0.0,1,0.0,0.0,1,0
-3784,2018-11-18,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Amlwch,0,0.0,0,0.0,0.0,1,0
-3787,2018-10-24,2018-10,2018,Occupational accident,Less serious,Occupational accident,Devonport,0,0.0,0,0.0,0.0,1,0
+3764,2018-11-30,2018-11,2018,Casualty with a ship,Marine incident,Contact,Dundee,0,,1,0.0,0.0,1,0
+3767,2018-12-21,2018-12,2018,Occupational accident,Very serious,Occupational accident,Beaumaris,0,,0,1.0,0.0,1,1
+3771,2018-11-24,2018-11,2018,Casualty with a ship,Marine incident,Grounding / stranding,0,0,,0,0.0,0.0,1,0
+3774,2018-11-20,2018-11,2018,Occupational accident,Serious,Occupational accident,London,0,,1,0.0,0.0,1,1
+3778,2018-11-30,2018-11,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,,1,0.0,0.0,2,0
+3780,2018-12-01,2018-12,2018,Casualty with a ship,Less serious,Contact,Liverpool,0,,1,0.0,0.0,1,0
+3784,2018-11-18,2018-11,2018,Casualty with a ship,Less serious,Loss of control,Amlwch,0,,0,0.0,0.0,1,0
+3787,2018-10-24,2018-10,2018,Occupational accident,Less serious,Occupational accident,Devonport,0,,0,0.0,0.0,1,0
 3795,2018-12-11,2018-12,2018,Casualty with a ship,Marine incident,Contact,Liverpool,Daylight,4.0,1,0.0,0.0,1,0
 3801,2018-10-24,2018-10,2018,Occupational accident,Less serious,Occupational accident,Devonport,Daylight,0.0,0,0.0,1.0,1,0
 3802,2018-11-25,2018-11,2018,Casualty with a ship,Serious,Contact,King's Lynn,Night,0.0,0,0.0,0.0,1,1
-3804,2018-12-09,2018-12,2018,Casualty with a ship,Marine incident,Contact,Goole,Night,0.0,1,0.0,0.0,1,0
+3804,2018-12-09,2018-12,2018,Casualty with a ship,Marine incident,Contact,Goole,Night,,1,0.0,0.0,1,0
 3806,2018-12-11,2018-12,2018,Casualty with a ship,Marine incident,Loss of control,Tarbert,Night,2.0,0,0.0,0.0,1,0
 3809,2018-12-11,2018-12,2018,Occupational accident,Less serious,Occupational accident,Rothesay,Night,1.0,0,0.0,1.0,1,0
 3817,2018-12-15,2018-12,2018,Casualty with a ship,Marine incident,Collision,Dartmouth,Daylight,4.0,0,0.0,0.0,2,0
 3818,2018-12-15,2018-12,2018,Casualty with a ship,Less serious,Loss of control,Inverkeithing,Unknown,,0,0.0,0.0,1,0
 3820,2018-12-17,2018-12,2018,Occupational accident,Very serious,Occupational accident,Liverpool,Daylight,1.0,1,1.0,0.0,1,1
-3823,2018-12-19,2018-12,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,0.0,1,0.0,1.0,1,0
-3825,2018-12-17,2018-12,2018,Casualty with a ship,Marine incident,Loss of control,Hull,0,0.0,0,0.0,0.0,1,0
+3823,2018-12-19,2018-12,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,0,,1,0.0,1.0,1,0
+3825,2018-12-17,2018-12,2018,Casualty with a ship,Marine incident,Loss of control,Hull,0,,0,0.0,0.0,1,0
 3826,2018-12-20,2018-12,2018,Casualty with a ship,Less serious,Contact,Kyle of Lochalsh,Night,2.0,0,0.0,1.0,1,0
 3830,2018-12-20,2018-12,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Unknown,,1,0.0,0.0,1,0
 3831,2018-12-20,2018-12,2018,Casualty with a ship,Marine incident,Contact,Hull,Unknown,,1,0.0,0.0,1,0
@@ -227,8 +227,8 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 3834,2018-12-16,2018-12,2018,Occupational accident,Less serious,Occupational accident,Fife (oil field),Daylight,,0,0.0,1.0,1,0
 3836,2018-12-28,2018-12,2018,Casualty with a ship,Serious,Contact,Sheerness,Night,0.0,1,0.0,0.0,1,1
 3838,2018-12-23,2018-12,2018,Casualty with a ship,Less serious,Grounding / stranding,Liverpool,Night,2.0,1,0.0,0.0,1,0
-3846,2018-12-28,2018-12,2018,Casualty with a ship,Marine incident,Contact,Goole,0,0.0,1,0.0,0.0,1,0
-3849,2018-09-11,2018-09,2018,Casualty with a ship,Marine incident,Contact,Portsmouth,0,0.0,0,0.0,0.0,1,0
+3846,2018-12-28,2018-12,2018,Casualty with a ship,Marine incident,Contact,Goole,0,,1,0.0,0.0,1,0
+3849,2018-09-11,2018-09,2018,Casualty with a ship,Marine incident,Contact,Portsmouth,0,,0,0.0,0.0,1,0
 3850,2018-06-17,2018-06,2018,Casualty with a ship,Less serious,Contact,Northfleet,Daylight,,1,0.0,0.0,1,0
 3851,2018-06-27,2018-06,2018,Occupational accident,Less serious,Occupational accident,Mostyn,Daylight,1.0,0,0.0,0.0,1,0
 3854,2018-11-27,2018-11,2018,Occupational accident,Less serious,Occupational accident,Dunoon,Night,4.0,0,0.0,1.0,1,0
@@ -288,7 +288,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4045,2018-07-27,2018-07,2018,Occupational accident,Less serious,Occupational accident,Southampton,Daylight,1.0,0,0.0,1.0,1,0
 4048,2018-07-31,2018-07,2018,Casualty with a ship,Marine incident,Grounding / stranding,Goole,Daylight,0.0,1,0.0,0.0,1,0
 4050,2018-07-29,2018-07,2018,Casualty with a ship,Marine incident,Grounding / stranding,Goole,Daylight,1.0,1,0.0,0.0,1,0
-4051,2018-07-29,2018-07,2018,Casualty with a ship,Marine incident,Grounding / stranding,Goole,Daylight,0.0,1,0.0,0.0,1,0
+4051,2018-07-29,2018-07,2018,Casualty with a ship,Marine incident,Grounding / stranding,Goole,Daylight,,1,0.0,0.0,1,0
 4053,2018-07-30,2018-07,2018,Occupational accident,Less serious,Occupational accident,Portland,Daylight,0.0,0,0.0,1.0,1,0
 4054,2018-07-28,2018-07,2018,Occupational accident,Less serious,Occupational accident,Stornoway,Daylight,3.0,0,0.0,1.0,1,0
 4055,2018-07-31,2018-07,2018,Occupational accident,Less serious,Occupational accident,Queenborough,Daylight,,0,0.0,1.0,1,0
@@ -305,7 +305,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4089,2018-07-08,2018-07,2018,Casualty with a ship,Less serious,Grounding / stranding,Poole,Daylight,3.0,0,0.0,0.0,1,0
 4091,2018-08-08,2018-08,2018,Occupational accident,Less serious,Occupational accident,Isle of Grain,Daylight,3.0,0,0.0,1.0,1,0
 4096,2018-08-09,2018-08,2018,Casualty with a ship,Less serious,Grounding / stranding,Girvan,Daylight,,0,0.0,0.0,1,0
-4101,2018-07-13,2018-07,2018,Casualty with a ship,Less serious,Grounding / stranding,Truro,0,0.0,0,0.0,0.0,1,0
+4101,2018-07-13,2018-07,2018,Casualty with a ship,Less serious,Grounding / stranding,Truro,0,,0,0.0,0.0,1,0
 4107,2017-12-29,2017-12,2017,Casualty with a ship,Marine incident,Damage / loss of equipment,Southampton,Night,1.0,1,0.0,0.0,1,0
 4110,2017-12-29,2017-12,2017,Casualty with a ship,Less serious,Contact,Southampton,Night,0.0,1,0.0,0.0,1,0
 4111,2018-01-24,2018-01,2018,Casualty with a ship,Less serious,Contact,Felixstowe,Night,3.0,1,0.0,0.0,1,0
@@ -342,7 +342,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4200,2018-02-14,2018-02,2018,Casualty with a ship,Less serious,Contact,Heysham,Daylight,4.0,0,0.0,0.0,1,0
 4201,2017-12-27,2017-12,2017,Casualty with a ship,Marine incident,Contact,Manchester ship canal,Night,1.0,1,0.0,0.0,1,0
 4202,2018-02-13,2018-02,2018,Casualty with a ship,Marine incident,Loss of control,Manchester ship canal,Night,2.0,1,0.0,0.0,1,0
-4203,2017-12-27,2017-12,2017,Casualty with a ship,Less serious,Non-accidental event,Liverpool,0,0.0,1,0.0,0.0,1,0
+4203,2017-12-27,2017-12,2017,Casualty with a ship,Less serious,Non-accidental event,Liverpool,0,,1,0.0,0.0,1,0
 4204,2018-02-05,2018-02,2018,Casualty with a ship,Marine incident,Contact,Lymington,Daylight,1.0,0,0.0,0.0,1,0
 4210,2018-02-16,2018-02,2018,Casualty with a ship,Less serious,Loss of control,Liverpool,Twilight,2.0,1,0.0,0.0,1,0
 4211,2017-02-14,2017-02,2017,Occupational accident,Marine incident,Occupational accident,Salcombe,Night,5.0,0,0.0,0.0,1,0
@@ -384,12 +384,12 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4309,2018-03-23,2018-03,2018,Occupational accident,Less serious,Occupational accident,Aberdeen,Unknown,,0,0.0,1.0,1,0
 4312,2018-03-20,2018-03,2018,Casualty with a ship,Less serious,Grounding / stranding,Aberdeen,Daylight,1.0,0,0.0,0.0,1,0
 4321,2018-03-24,2018-03,2018,Casualty with a ship,Less serious,Contact,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
-4326,2019-04-26,2019-04,2019,Casualty with a ship,Marine incident,Contact,Lowestoft,0,0.0,0,0.0,0.0,1,0
+4326,2019-04-26,2019-04,2019,Casualty with a ship,Marine incident,Contact,Lowestoft,0,,0,0.0,0.0,1,0
 4329,2019-01-03,2019-01,2019,Occupational accident,Less serious,Occupational accident,Southampton,0,1.0,0,0.0,1.0,1,0
 4351,2019-01-10,2019-01,2019,Casualty with a ship,Marine incident,Contact,Manchester,Daylight,2.0,1,0.0,0.0,1,0
-4355,2019-01-14,2019-01,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Leith,0,0.0,0,0.0,0.0,1,0
+4355,2019-01-14,2019-01,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Leith,0,,0,0.0,0.0,1,0
 4356,2019-01-13,2019-01,2019,Casualty with a ship,Less serious,Contact,Portbury,Night,2.0,1,0.0,0.0,1,0
-4357,2019-01-13,2019-01,2019,Occupational accident,Less serious,Occupational accident,Cairnryan,0,0.0,0,0.0,1.0,1,0
+4357,2019-01-13,2019-01,2019,Occupational accident,Less serious,Occupational accident,Cairnryan,0,,0,0.0,1.0,1,0
 4365,2019-01-15,2019-01,2019,Casualty with a ship,Less serious,Collision,Immingham,Unknown,,0,0.0,0.0,2,0
 4366,2019-01-17,2019-01,2019,Casualty with a ship,Less serious,Loss of control,St Kilda,Daylight,3.0,0,0.0,0.0,1,0
 4367,2019-01-17,2019-01,2019,Casualty with a ship,Serious,Floating object,London,Night,3.0,0,0.0,0.0,1,1
@@ -403,16 +403,16 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4395,2019-01-20,2019-01,2019,Occupational accident,Less serious,Occupational accident,Belfast,Night,2.0,1,0.0,1.0,1,0
 4398,2019-01-22,2019-01,2019,Occupational accident,Marine incident,Occupational accident,Belfast,Daylight,2.0,1,0.0,0.0,1,0
 4400,2019-01-25,2019-01,2019,Occupational accident,Less serious,Occupational accident,Lymington,Daylight,,0,0.0,1.0,1,0
-4401,2019-01-27,2019-01,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Larne,0,0.0,0,0.0,1.0,1,0
+4401,2019-01-27,2019-01,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Larne,0,,0,0.0,1.0,1,0
 4404,2019-01-24,2019-01,2019,Casualty with a ship,Marine incident,Contact,Manchester,Night,2.0,1,0.0,0.0,1,0
 4409,2019-01-26,2019-01,2019,Casualty with a ship,Marine incident,Contact,Ridham Dock,Daylight,2.0,1,0.0,0.0,1,0
 4410,2018-11-25,2018-11,2018,Casualty with a ship,Marine incident,Damage / loss of equipment,Birkenhead,Daylight,2.0,0,0.0,0.0,1,0
-4413,2019-01-29,2019-01,2019,Occupational accident,Less serious,Occupational accident,Tobermory,0,0.0,0,0.0,1.0,1,0
+4413,2019-01-29,2019-01,2019,Occupational accident,Less serious,Occupational accident,Tobermory,0,,0,0.0,1.0,1,0
 4415,2019-01-27,2019-01,2019,Casualty with a ship,Marine incident,Loss of control,Macduff,Daylight,8.0,0,0.0,0.0,1,0
 4416,2019-01-27,2019-01,2019,Occupational accident,Very serious,Occupational accident,Liverpool,Night,4.0,0,1.0,0.0,1,1
 4417,2019-01-29,2019-01,2019,Occupational accident,Less serious,Occupational accident,Greenock,Daylight,1.0,0,0.0,1.0,1,0
 4419,2019-01-18,2019-01,2019,Occupational accident,Marine incident,Occupational accident,Heysham,Daylight,,1,0.0,0.0,1,0
-4422,2019-01-12,2019-01,2019,Occupational accident,Less serious,Occupational accident,Peterhead,0,0.0,0,0.0,1.0,1,0
+4422,2019-01-12,2019-01,2019,Occupational accident,Less serious,Occupational accident,Peterhead,0,,0,0.0,1.0,1,0
 4426,2019-01-28,2019-01,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Barrow in Furness,Daylight,3.0,0,0.0,1.0,1,0
 4428,2018-11-09,2018-11,2018,Occupational accident,Less serious,Occupational accident,Plymouth,Night,3.0,0,0.0,1.0,1,0
 4441,2019-02-07,2019-02,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
@@ -455,7 +455,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4546,2019-03-15,2019-03,2019,Casualty with a ship,Less serious,Collision,Immingham,Night,,1,0.0,0.0,2,0
 4550,2019-03-20,2019-03,2019,Casualty with a ship,Marine incident,Contact,Milford Haven,Daylight,,1,0.0,0.0,1,0
 4557,2019-03-15,2019-03,2019,Casualty with a ship,Less serious,Collision,Immingham,Night,,1,0.0,0.0,2,0
-4558,2019-03-22,2019-03,2019,Occupational accident,Less serious,Occupational accident,Immingham,0,0.0,1,0.0,1.0,1,0
+4558,2019-03-22,2019-03,2019,Occupational accident,Less serious,Occupational accident,Immingham,0,,1,0.0,1.0,1,0
 4559,2019-03-20,2019-03,2019,Casualty with a ship,Marine incident,Contact,Harwich,Daylight,3.0,0,0.0,0.0,1,0
 4562,2019-03-24,2019-03,2019,Casualty with a ship,Less serious,Flooding / foundering,Lochinver,Unknown,,0,0.0,0.0,1,0
 4563,2019-03-23,2019-03,2019,Casualty with a ship,Less serious,Loss of control,Teesport,Unknown,,1,0.0,0.0,1,0
@@ -481,17 +481,17 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4619,2019-04-06,2019-04,2019,Casualty with a ship,Marine incident,Contact,Lowestoft,Daylight,2.0,0,0.0,0.0,1,0
 4620,2019-04-08,2019-04,2019,Casualty with a ship,Marine incident,Damage / loss of equipment,Harwich,Daylight,1.0,0,0.0,0.0,1,0
 4622,2019-04-10,2019-04,2019,Casualty with a ship,Marine incident,Fire / explosion,0,Daylight,,0,0.0,0.0,1,0
-4623,2019-04-05,2019-04,2019,Casualty with a ship,Marine incident,Collision,Milford Haven,0,0.0,0,0.0,0.0,2,0
+4623,2019-04-05,2019-04,2019,Casualty with a ship,Marine incident,Collision,Milford Haven,0,,0,0.0,0.0,2,0
 4624,2019-04-10,2019-04,2019,Casualty with a ship,Less serious,Loss of control,Lochboisdale,Unknown,,0,0.0,0.0,1,0
 4627,2019-04-11,2019-04,2019,Casualty with a ship,Less serious,Flooding / foundering,Lowestoft,Daylight,3.0,0,0.0,0.0,1,0
 4634,2019-07-10,2019-07,2019,Casualty with a ship,Less serious,Flooding / foundering,Ardglass,Night,,0,0.0,0.0,1,0
 4638,2019-07-10,2019-07,2019,Casualty with a ship,Less serious,Grounding / stranding,Bridlington,Night,1.0,0,0.0,0.0,1,0
 4639,2019-06-22,2019-06,2019,Casualty with a ship,Marine incident,Collision,Poole,Twilight,2.0,0,0.0,0.0,1,0
 4646,2019-07-12,2019-07,2019,Occupational accident,Less serious,Occupational accident,St Andrews,Daylight,0.0,0,0.0,1.0,1,0
-4647,2019-07-12,2019-07,2019,Occupational accident,Marine incident,Occupational accident,Peterhead,0,0.0,0,0.0,0.0,1,0
+4647,2019-07-12,2019-07,2019,Occupational accident,Marine incident,Occupational accident,Peterhead,0,,0,0.0,0.0,1,0
 4651,2019-07-11,2019-07,2019,Occupational accident,Less serious,Occupational accident,Southampton,Daylight,0.0,0,0.0,1.0,1,0
 4652,2019-04-12,2019-04,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Mallaig,Daylight,1.0,0,0.0,0.0,1,0
-4671,2018-05-17,2018-05,2018,Casualty with a ship,Serious,Floating object,Garston,0,0.0,1,0.0,0.0,1,1
+4671,2018-05-17,2018-05,2018,Casualty with a ship,Serious,Floating object,Garston,0,,1,0.0,0.0,1,1
 4672,2019-06-27,2019-06,2019,Occupational accident,Less serious,Occupational accident,Lyness,Daylight,4.0,0,0.0,1.0,1,0
 4674,2019-04-16,2019-04,2019,Casualty with a ship,Less serious,Collision,Buckie,Daylight,1.0,1,0.0,0.0,2,0
 4686,2019-07-15,2019-07,2019,Casualty with a ship,Marine incident,Fire / explosion,Inverkip,Unknown,,0,0.0,0.0,1,0
@@ -499,14 +499,14 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4708,2019-09-05,2019-09,2019,Casualty with a ship,Less serious,Grounding / stranding,Stornoway,Daylight,3.0,0,0.0,0.0,1,0
 4711,2019-08-25,2019-08,2019,Occupational accident,Marine incident,Occupational accident,Liverpool,Daylight,2.0,0,0.0,0.0,1,0
 4714,2019-09-15,2019-09,2019,Casualty with a ship,Marine incident,Flooding / foundering,Buckie,Unknown,,0,0.0,0.0,1,0
-4717,2019-09-17,2019-09,2019,Casualty with a ship,Very serious,Collision,Milford Haven,0,0.0,0,1.0,0.0,2,1
+4717,2019-09-17,2019-09,2019,Casualty with a ship,Very serious,Collision,Milford Haven,0,,0,1.0,0.0,2,1
 4719,2019-08-02,2019-08,2019,Occupational accident,Marine incident,Occupational accident,St Mary's,Unknown,,0,0.0,0.0,1,0
-4728,2019-10-07,2019-10,2019,Casualty with a ship,Marine incident,Contact,Hull,0,0.0,0,0.0,0.0,1,0
+4728,2019-10-07,2019-10,2019,Casualty with a ship,Marine incident,Contact,Hull,0,,0,0.0,0.0,1,0
 4734,2019-10-17,2019-10,2019,Casualty with a ship,Less serious,Grounding / stranding,Poole,Daylight,2.0,0,0.0,0.0,1,0
 4736,2019-04-21,2019-04,2019,Casualty with a ship,Marine incident,Loss of control,Liverpool,Twilight,2.0,0,0.0,0.0,1,0
 4745,2019-10-28,2019-10,2019,Casualty with a ship,Less serious,Loss of control,Goole,Night,1.0,1,0.0,0.0,1,0
 4746,2019-10-28,2019-10,2019,Casualty with a ship,Less serious,Grounding / stranding,Manchester,Night,1.0,1,0.0,0.0,1,0
-4753,2019-11-12,2019-11,2019,Occupational accident,Very serious,Occupational accident,Milford Haven,0,0.0,0,1.0,0.0,1,1
+4753,2019-11-12,2019-11,2019,Occupational accident,Very serious,Occupational accident,Milford Haven,0,,0,1.0,0.0,1,1
 4768,2019-03-13,2019-03,2019,Occupational accident,Less serious,Occupational accident,London,Twilight,2.0,0,0.0,1.0,1,0
 4776,2019-12-07,2019-12,2019,Occupational accident,Less serious,Occupational accident,Gosport,Daylight,0.0,0,0.0,1.0,1,0
 4792,2019-04-17,2019-04,2019,Occupational accident,Less serious,Occupational accident,Dover,Daylight,1.0,0,0.0,1.0,1,0
@@ -516,7 +516,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4815,2019-04-29,2019-04,2019,Casualty with a ship,Less serious,Loss of control,Lerwick,Unknown,,0,0.0,0.0,1,0
 4817,2019-04-29,2019-04,2019,Occupational accident,Very serious,Occupational accident,Kilkeel,Daylight,3.0,0,1.0,0.0,1,1
 4818,2019-04-23,2019-04,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
-4822,2019-04-29,2019-04,2019,Casualty with a ship,Marine incident,Loss of control,Falmouth,0,0.0,0,0.0,0.0,1,0
+4822,2019-04-29,2019-04,2019,Casualty with a ship,Marine incident,Loss of control,Falmouth,0,,0,0.0,0.0,1,0
 4825,2019-05-01,2019-05,2019,Casualty with a ship,Less serious,Fire / explosion,Harwich,Daylight,1.0,0,0.0,0.0,1,0
 4829,2019-05-02,2019-05,2019,Casualty with a ship,Less serious,Loss of control,Goole,Unknown,4.0,1,0.0,0.0,1,0
 4830,2019-05-02,2019-05,2019,Casualty with a ship,Marine incident,Contact,Manchester,Daylight,3.0,1,0.0,0.0,1,0
@@ -554,15 +554,15 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 4928,2019-06-03,2019-06,2019,Casualty with a ship,Marine incident,Contact,Hartlepool,Daylight,2.0,1,0.0,0.0,1,0
 4937,2019-06-05,2019-06,2019,Casualty with a ship,Less serious,Grounding / stranding,London,Night,1.0,0,0.0,0.0,1,0
 4939,2019-06-04,2019-06,2019,Casualty with a ship,Less serious,Loss of control,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
-4946,2019-05-18,2019-05,2019,Casualty with a ship,Less serious,Grounding / stranding,London,0,0.0,0,0.0,0.0,1,0
+4946,2019-05-18,2019-05,2019,Casualty with a ship,Less serious,Grounding / stranding,London,0,,0,0.0,0.0,1,0
 4950,2019-05-26,2019-05,2019,Occupational accident,Less serious,Occupational accident,Gills,Daylight,,0,0.0,1.0,1,0
 4954,2019-04-11,2019-04,2019,Occupational accident,Marine incident,Occupational accident,Chatham,Daylight,0.0,0,0.0,0.0,1,0
 4960,2019-06-11,2019-06,2019,Casualty with a ship,Less serious,Loss of control,Buckie,Night,,0,0.0,0.0,1,0
-4972,2019-06-18,2019-06,2019,Casualty with a ship,Less serious,Collision,Troon,0,0.0,0,0.0,0.0,2,0
+4972,2019-06-18,2019-06,2019,Casualty with a ship,Less serious,Collision,Troon,0,,0,0.0,0.0,2,0
 4973,2019-06-17,2019-06,2019,Casualty with a ship,Marine incident,Grounding / stranding,Lerwick,Daylight,4.0,0,0.0,0.0,1,0
 4978,2019-06-18,2019-06,2019,Occupational accident,Less serious,Occupational accident,Northfleet,Unknown,,1,0.0,1.0,1,0
 4981,2019-06-14,2019-06,2019,Occupational accident,Less serious,Occupational accident,Immingham,Daylight,,0,0.0,1.0,1,0
-4982,2013-11-26,2013-11,2013,Occupational accident,Serious,Occupational accident,Immingham,0,0.0,1,0.0,1.0,1,1
+4982,2013-11-26,2013-11,2013,Occupational accident,Serious,Occupational accident,Immingham,0,,1,0.0,1.0,1,1
 4983,2019-06-18,2019-06,2019,Casualty with a ship,Marine incident,Contact,Goole,Unknown,,0,0.0,0.0,1,0
 4984,2019-06-17,2019-06,2019,Casualty with a ship,Very serious,Flooding / foundering,Fleetwood,Unknown,,0,0.0,0.0,1,1
 4985,2019-06-15,2019-06,2019,Casualty with a ship,Marine incident,Contact,Barton upon Humber,Unknown,,0,0.0,0.0,1,0
@@ -590,7 +590,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5069,2019-07-20,2019-07,2019,Casualty with a ship,Marine incident,Loss of control,Milford Haven,Daylight,,0,0.0,0.0,1,0
 5073,2019-07-22,2019-07,2019,Occupational accident,Less serious,Occupational accident,Bay Of Ulsta,Daylight,0.0,0,0.0,1.0,1,0
 5076,2019-07-23,2019-07,2019,Casualty with a ship,Less serious,Collision,Grimsby,Twilight,2.0,1,0.0,0.0,2,0
-5081,2019-07-26,2019-07,2019,Casualty with a ship,Less serious,Loss of control,Berwick-upon-Tweed,0,0.0,0,0.0,0.0,1,0
+5081,2019-07-26,2019-07,2019,Casualty with a ship,Less serious,Loss of control,Berwick-upon-Tweed,0,,0,0.0,0.0,1,0
 5082,2019-06-06,2019-06,2019,Occupational accident,Less serious,Occupational accident,Gourock,Daylight,0.0,0,0.0,1.0,1,0
 5084,2019-07-28,2019-07,2019,Occupational accident,Less serious,Occupational accident,Liverpool,Night,1.0,0,0.0,1.0,1,0
 5087,2019-07-20,2019-07,2019,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Night,3.0,1,0.0,0.0,1,0
@@ -624,9 +624,9 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5164,2019-08-22,2019-08,2019,Casualty with a ship,Less serious,Grounding / stranding,Belfast,Daylight,1.0,1,0.0,0.0,1,0
 5168,2019-07-05,2019-07,2019,Casualty with a ship,Less serious,Collision,Poole,Daylight,2.0,0,0.0,0.0,2,0
 5173,2019-08-29,2019-08,2019,Casualty with a ship,Less serious,Collision,Aberdeen,Daylight,0.0,0,0.0,0.0,2,0
-5176,2019-06-26,2019-06,2019,Occupational accident,Less serious,Occupational accident,Milford Haven,0,0.0,1,0.0,1.0,1,0
+5176,2019-06-26,2019-06,2019,Occupational accident,Less serious,Occupational accident,Milford Haven,0,,1,0.0,1.0,1,0
 5180,2019-08-28,2019-08,2019,Occupational accident,Less serious,Occupational accident,Portland,Daylight,2.0,0,0.0,1.0,1,0
-5182,2019-08-31,2019-08,2019,Casualty with a ship,Less serious,Grounding / stranding,Ardglass,Daylight,0.0,0,0.0,0.0,1,0
+5182,2019-08-31,2019-08,2019,Casualty with a ship,Less serious,Grounding / stranding,Ardglass,Daylight,,0,0.0,0.0,1,0
 5185,2019-08-29,2019-08,2019,Occupational accident,Marine incident,Occupational accident,Immingham,Daylight,,1,0.0,0.0,1,0
 5186,2019-08-26,2019-08,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Night,1.0,1,0.0,0.0,1,0
 5188,2019-08-30,2019-08,2019,Casualty with a ship,Less serious,Grounding / stranding,Fowey,Night,2.0,1,0.0,0.0,1,0
@@ -640,7 +640,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5204,2019-09-10,2019-09,2019,Casualty with a ship,Marine incident,Contact,Immingham,Unknown,,1,0.0,0.0,1,0
 5205,2019-08-29,2019-08,2019,Casualty with a ship,Marine incident,Damage / loss of equipment,Avonmouth,Unknown,,1,0.0,0.0,1,0
 5207,2019-09-15,2019-09,2019,Casualty with a ship,Less serious,Grounding / stranding,Kyleakin,Unknown,,1,0.0,0.0,1,0
-5209,2019-09-16,2019-09,2019,Casualty with a ship,Less serious,Capsizing / listing,Sunderland,0,0.0,0,0.0,0.0,1,0
+5209,2019-09-16,2019-09,2019,Casualty with a ship,Less serious,Capsizing / listing,Sunderland,0,,0,0.0,0.0,1,0
 5222,2019-09-06,2019-09,2019,Occupational accident,Less serious,Occupational accident,Lowestoft,Daylight,2.0,0,0.0,1.0,1,0
 5224,2019-09-12,2019-09,2019,Occupational accident,Less serious,Occupational accident,Other,Daylight,2.0,0,0.0,1.0,1,0
 5230,2019-09-27,2019-09,2019,Occupational accident,Less serious,Occupational accident,Penzance,Daylight,3.0,0,0.0,1.0,1,0
@@ -651,7 +651,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5242,2019-09-20,2019-09,2019,Casualty with a ship,Marine incident,Loss of control,Liverpool,Daylight,2.0,1,0.0,0.0,1,0
 5244,2019-09-30,2019-09,2019,Casualty with a ship,Less serious,Flooding / foundering,Liverpool,Daylight,0.0,0,0.0,0.0,1,0
 5255,2019-10-11,2019-10,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
-5258,2019-09-18,2019-09,2019,Casualty with a ship,Less serious,Collision,Immingham,0,0.0,1,0.0,0.0,2,0
+5258,2019-09-18,2019-09,2019,Casualty with a ship,Less serious,Collision,Immingham,0,,1,0.0,0.0,2,0
 5265,2019-10-15,2019-10,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Night,2.0,1,0.0,0.0,1,0
 5269,2019-10-10,2019-10,2019,Occupational accident,Less serious,Occupational accident,London,Daylight,1.0,0,0.0,1.0,1,0
 5271,2019-10-16,2019-10,2019,Casualty with a ship,Marine incident,Contact,Liverpool,Daylight,2.0,0,0.0,0.0,1,0
@@ -665,11 +665,11 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5301,2019-11-11,2019-11,2019,Occupational accident,Less serious,Occupational accident,Sunderland,Unknown,,0,0.0,1.0,1,0
 5307,2019-10-30,2019-10,2019,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,Night,,0,0.0,0.0,1,0
 5308,2019-11-15,2019-11,2019,Occupational accident,Less serious,Occupational accident,Tilbury,Unknown,,0,0.0,1.0,1,0
-5309,2019-11-18,2019-11,2019,Casualty with a ship,Less serious,Loss of control,Shoreham,0,0.0,1,0.0,0.0,1,0
+5309,2019-11-18,2019-11,2019,Casualty with a ship,Less serious,Loss of control,Shoreham,0,,1,0.0,0.0,1,0
 5310,2019-11-15,2019-11,2019,Occupational accident,Very serious,Occupational accident,Newlyn,Unknown,,0,1.0,0.0,1,1
 5313,2019-11-14,2019-11,2019,Occupational accident,Less serious,Occupational accident,Banff,Night,0.0,0,0.0,1.0,1,0
 5314,2019-11-18,2019-11,2019,Casualty with a ship,Marine incident,Loss of control,Shoreham,Night,1.0,1,0.0,0.0,1,0
-5315,2019-11-19,2019-11,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Bristol,Twilight,0.0,1,0.0,0.0,1,0
+5315,2019-11-19,2019-11,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Bristol,Twilight,,1,0.0,0.0,1,0
 5316,2019-11-15,2019-11,2019,Casualty with a ship,Marine incident,Contact,Manchester,Night,2.0,1,0.0,0.0,1,0
 5318,2019-11-17,2019-11,2019,Casualty with a ship,Marine incident,Loss of control,River Medway,Night,2.0,1,0.0,0.0,1,0
 5319,2019-11-19,2019-11,2019,Occupational accident,Less serious,Occupational accident,Dover,Daylight,2.0,0,0.0,1.0,1,0
@@ -695,7 +695,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 5383,2019-12-22,2019-12,2019,Casualty with a ship,Marine incident,Contact,Grimsby,Daylight,3.0,1,0.0,0.0,1,0
 5387,2019-12-23,2019-12,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Portsmouth,0,,0,0.0,0.0,1,0
 5389,2019-12-23,2019-12,2019,Casualty with a ship,Marine incident,Damage / loss of equipment,Portsmouth,Daylight,3.0,0,0.0,0.0,1,0
-5392,2019-12-02,2019-12,2019,Occupational accident,Serious,Occupational accident,Immingham,0,0.0,1,0.0,1.0,1,1
+5392,2019-12-02,2019-12,2019,Occupational accident,Serious,Occupational accident,Immingham,0,,1,0.0,1.0,1,1
 5395,2019-07-09,2019-07,2019,Occupational accident,Marine incident,Occupational accident,London,Daylight,,0,0.0,0.0,1,0
 5399,2019-12-22,2019-12,2019,Casualty with a ship,Less serious,Damage / loss of equipment,Southampton,Daylight,0.0,0,0.0,0.0,1,0
 5404,2019-07-23,2019-07,2019,Casualty with a ship,Less serious,Loss of control,Ipswich,Daylight,0.0,1,0.0,0.0,1,0
@@ -3542,7 +3542,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 61223,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Unknown,,1,0.0,0.0,1,0
 61224,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Contact,Milford Haven,Daylight,2.0,0,0.0,0.0,1,0
 61225,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Unknown,,1,0.0,0.0,1,0
-61226,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,0.0,1,0.0,0.0,1,0
+61226,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,,1,0.0,0.0,1,0
 61227,2021-05-01,2021-05,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,Unknown,,1,0.0,0.0,1,0
 61228,2021-05-01,2021-05,2021,Casualty with a ship,Less serious,Loss of control,Milford Haven,Twilight,2.0,0,0.0,0.0,1,0
 61229,2021-05-01,2021-05,2021,Casualty with a ship,Less serious,Collision,Sheerness,Night,1.0,1,0.0,0.0,2,0
@@ -3682,15 +3682,15 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 61363,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Forth,Unknown,,0,0.0,0.0,1,0
 61364,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,Unknown,,1,0.0,0.0,1,0
 61365,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Southampton,Unknown,,1,0.0,0.0,1,0
-61366,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,0,0.0,1,0.0,0.0,1,0
+61366,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,0,,1,0.0,0.0,1,0
 61367,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Contact,Poole,Twilight,,0,0.0,0.0,1,0
-61368,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,0.0,1,0.0,0.0,1,0
+61368,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Liverpool,0,,1,0.0,0.0,1,0
 61369,2021-08-01,2021-08,2021,Casualty with a ship,Less serious,Grounding / stranding,Poole,Unknown,,0,0.0,0.0,1,0
-61370,2021-08-01,2021-08,2021,Casualty with a ship,Less serious,Contact,Conwy,0,0.0,0,0.0,0.0,1,0
+61370,2021-08-01,2021-08,2021,Casualty with a ship,Less serious,Contact,Conwy,0,,0,0.0,0.0,1,0
 61371,2021-08-01,2021-08,2021,Casualty with a ship,Less serious,Grounding / stranding,Padstow,Unknown,,0,0.0,0.0,1,0
 61372,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,St Ives,Daylight,4.0,0,0.0,0.0,1,0
 61373,2021-08-01,2021-08,2021,Occupational accident,Less serious,Occupational accident,Dover,Daylight,4.0,0,0.0,1.0,1,0
-61374,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Falmouth,0,0.0,0,0.0,0.0,1,0
+61374,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Falmouth,0,,0,0.0,0.0,1,0
 61375,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Weymouth,Daylight,4.0,0,0.0,0.0,1,0
 61376,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,Daylight,4.0,0,0.0,0.0,1,0
 61377,2021-08-01,2021-08,2021,Casualty with a ship,Marine incident,Capsizing / listing,Porthcawl,Daylight,,0,0.0,0.0,1,0
@@ -3759,11 +3759,11 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 61440,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Port Talbot,Unknown,,1,0.0,0.0,1,0
 61441,2021-09-01,2021-09,2021,Occupational accident,Marine incident,Occupational accident,Milford Haven,Daylight,4.0,0,0.0,0.0,1,0
 61442,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Milford Haven,Unknown,,1,0.0,0.0,1,0
-61443,2021-09-01,2021-09,2021,Occupational accident,Marine incident,Occupational accident,Dundee,Daylight,0.0,0,0.0,0.0,1,0
+61443,2021-09-01,2021-09,2021,Occupational accident,Marine incident,Occupational accident,Dundee,Daylight,,0,0.0,0.0,1,0
 61444,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Contact,Milford Haven,Daylight,1.0,0,0.0,0.0,1,0
-61445,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,,0,0.0,1,0.0,0.0,1,0
+61445,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,,0,,1,0.0,0.0,1,0
 61446,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Loss of control,Lowestoft,Unknown,,0,0.0,0.0,1,0
-61447,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Medway Ports,0,0.0,1,0.0,0.0,1,0
+61447,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Medway Ports,0,,1,0.0,0.0,1,0
 61448,2021-09-01,2021-09,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,Edinburgh,Unknown,,0,0.0,0.0,1,0
 61449,2021-09-01,2021-09,2021,Occupational accident,Marine incident,Occupational accident,Milford Haven,Night,,1,0.0,0.0,1,0
 61450,2021-09-01,2021-09,2021,Casualty with a ship,Serious,Contact,,Daylight,1.0,0,0.0,0.0,1,1
@@ -3912,7 +3912,7 @@ occ_id,date,month,year,nature,severity,event,port,light,sea_force,cargo_involved
 61593,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Fire / explosion,Portsmouth,Daylight,3.0,1,0.0,0.0,1,0
 61594,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Contact,King's Lynn,Night,,0,0.0,0.0,1,0
 61595,2021-12-01,2021-12,2021,Casualty with a ship,Less serious,Collision,Southampton,Night,,1,0.0,0.0,2,0
-61596,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Contact,Portsmouth,0,0.0,0,0.0,0.0,1,0
+61596,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Contact,Portsmouth,0,,0,0.0,0.0,1,0
 61597,2021-12-01,2021-12,2021,Casualty with a ship,Less serious,Loss of control,Liverpool,Night,,0,0.0,0.0,1,0
 61598,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Contact,,Daylight,,1,0.0,0.0,1,0
 61599,2021-12-01,2021-12,2021,Casualty with a ship,Marine incident,Damage / loss of equipment,London,Daylight,,1,0.0,0.0,1,0
