@@ -19,7 +19,9 @@ Risk-scoring model in Python: [code_Python/property-loss-ratio](code_Python/prop
 Python, public data: [code_Python/social-media-insights](code_Python/social-media-insights)
 
 ## 5. Marine Cargo Risk Dashboard
-Interactive dashboard: https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine
+Power BI report (star schema, DAX): [code_PowerBI/marine-cargo-risk](code_PowerBI/marine-cargo-risk)
+
+Web version: https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine
 from this article : https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-dashboard/
 
 Data preparation and monthly report: [code_Python/marine-cargo-risk](code_Python/marine-cargo-risk)

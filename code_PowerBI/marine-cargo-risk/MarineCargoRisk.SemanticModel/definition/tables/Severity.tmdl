@@ -44,7 +44,7 @@ table Severity
 		source =
 				let
 				    Source = #table(
-				        type table [Severity = type text, Weight = Int64.Type, #"Is Serious" = type text, Order = Int64.Type],
+				        type table [Severity = text, Weight = Int64.Type, #"Is Serious" = text, Order = Int64.Type],
 				        {
 				            {"Marine incident", 1, "No", 1},
 				            {"Less serious", 2, "No", 2},

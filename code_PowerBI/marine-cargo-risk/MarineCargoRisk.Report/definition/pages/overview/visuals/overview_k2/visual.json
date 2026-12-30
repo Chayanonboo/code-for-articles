@@ -23,12 +23,12 @@
                       "Entity": "Events"
                     }
                   },
-                  "Property": "Rate vs All Cargo"
+                  "Property": "Top 5 Port Share"
                 }
               },
-              "queryRef": "Events.Rate vs All Cargo",
-              "nativeQueryRef": "Rate vs All Cargo",
-              "displayName": "Serious rate against all cargo"
+              "queryRef": "Events.Top 5 Port Share",
+              "nativeQueryRef": "Top 5 Port Share",
+              "displayName": "Events in the top five ports"
             }
           ]
         }
@@ -111,7 +111,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Serious rate against all cargo'"
+                  "Value": "'Events in the top five ports'"
                 }
               }
             }

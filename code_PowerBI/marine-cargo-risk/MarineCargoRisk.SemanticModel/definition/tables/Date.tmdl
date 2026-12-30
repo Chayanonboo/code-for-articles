@@ -37,9 +37,9 @@ table Date
 				let
 				    Days = List.Dates(#date(2013, 1, 1), Duration.Days(#date(2021, 12, 31) - #date(2013, 1, 1)) + 1, #duration(1, 0, 0, 0)),
 				    Source = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
-				    Year = Table.AddColumn(Source, "Year", each Date.Year([Date]), Int64.Type),
-				    MonthStart = Table.AddColumn(Year, "Month Start", each Date.StartOfMonth([Date]), type date)
+				    AddedYear = Table.AddColumn(Source, "Year", each Date.Year([Date]), Int64.Type),
+				    AddedMonthStart = Table.AddColumn(AddedYear, "Month Start", each Date.StartOfMonth([Date]), type date)
 				in
-				    MonthStart
+				    AddedMonthStart
 
 	annotation PBI_ResultType = Table

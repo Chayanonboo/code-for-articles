@@ -77,6 +77,13 @@ table Events
 		displayFolder: 2 Time
 		lineageTag: 4afa11f4-af68-5d4a-bd27-215582cc93f0
 
+	/// Events with 0 for months that had none, so the line chart does not skip them.
+	measure 'Monthly Events' =
+			[Events] + 0
+		formatString: #,##0
+		displayFolder: 2 Time
+		lineageTag: 7789266b-5eee-572e-b20c-2b35221a93ab
+
 	/// Mean + 2 standard deviations of the previous 24 months (at least 12 needed). Looks back past the year filter.
 	measure 'Control Limit' =
 			VAR ThisMonth = MAX ( 'Date'[Month Start] )
@@ -310,26 +317,26 @@ table Events
 				        {{"vessel_id", Int64.Type}, {"occ_id", Int64.Type}, {"date", type date}, {"sea_force", type number}, {"lives_lost", type number}},
 				        "en-US"
 				    ),
-				    ShipType = Table.AddColumn(Typed, "Ship Type", each
+				    AddedShipType = Table.AddColumn(Typed, "Ship Type", each
 				        if List.Contains({"Chemical tanker", "Oil tanker", "Liquified gas tanker", "Tanker (liquid non-flammable)", "Combination carrier"}, [ship_l3]) then "Tanker"
 				        else if [ship_l3] = "Ro-ro cargo" then "Ro-Ro cargo"
 				        else if List.Contains({"General cargo", "Container ship", "Bulk carrier"}, [ship_l3]) then [ship_l3]
 				        else "Other cargo", type text),
 				    // Types with fewer than 10 cargo events are grouped, as in the Python version
-				    AccidentType = Table.AddColumn(ShipType, "Accident Type", each
+				    AddedAccidentType = Table.AddColumn(AddedShipType, "Accident Type", each
 				        if [event] = "Grounding -> power" then "Grounding / stranding"
 				        else if List.Contains({"Contact", "Occupational accident", "Damage / loss of equipment", "Loss of control", "Collision", "Grounding / stranding", "Fire / explosion"}, [event]) then [event]
 				        else "Other (rare)", type text),
 				    // Missing light and sea state stay visible as their own group instead of counting as daylight or calm
-				    Light = Table.AddColumn(AccidentType, "Light Group", each
+				    AddedLight = Table.AddColumn(AddedAccidentType, "Light Group", each
 				        if [light] = "Night" or [light] = "Twilight" then "Night / twilight"
 				        else if [light] = "Daylight" then "Daylight"
 				        else "Not recorded", type text),
-				    SeaState = Table.AddColumn(Light, "Sea State", each
+				    AddedSeaState = Table.AddColumn(AddedLight, "Sea State", each
 				        if [sea_force] = null then "Not recorded"
 				        else if [sea_force] >= 4 then "Sea state 4+"
 				        else "Sea state 0-3", type text),
-				    PortFilled = Table.ReplaceValue(SeaState, null, "Unknown", Replacer.ReplaceValue, {"port"}),
+				    PortFilled = Table.ReplaceValue(AddedSeaState, null, "Unknown", Replacer.ReplaceValue, {"port"}),
 				    LivesLost = Table.AddColumn(PortFilled, "Lives Lost", each if [lives_lost] = null then 0 else [lives_lost], Int64.Type),
 				    Removed = Table.RemoveColumns(LivesLost, {"ship_l3", "event", "light", "sea_force", "lives_lost"}),
 				    Renamed = Table.RenameColumns(

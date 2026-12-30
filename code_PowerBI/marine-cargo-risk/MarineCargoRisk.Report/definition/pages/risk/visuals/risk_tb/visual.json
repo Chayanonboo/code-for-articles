@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "Accident Type.Accident Type",
-              "nativeQueryRef": "Accident Type",
-              "active": true
+              "nativeQueryRef": "Accident Type"
             },
             {
               "field": {
@@ -88,6 +87,21 @@
               "queryRef": "Events.Serious Rate",
               "nativeQueryRef": "Serious Rate",
               "displayName": "Serious rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Events"
+                    }
+                  },
+                  "Property": "Rate vs All Cargo"
+                }
+              },
+              "queryRef": "Events.Rate vs All Cargo",
+              "nativeQueryRef": "Rate vs All Cargo",
+              "displayName": "Against all cargo"
             },
             {
               "field": {

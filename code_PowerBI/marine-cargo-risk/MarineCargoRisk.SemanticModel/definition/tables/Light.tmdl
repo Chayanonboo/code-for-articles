@@ -27,7 +27,7 @@ table Light
 		source =
 				let
 				    Source = #table(
-				        type table [Light = type text, Order = Int64.Type],
+				        type table [Light = text, Order = Int64.Type],
 				        {
 				            {"Daylight", 1},
 				            {"Night / twilight", 2},

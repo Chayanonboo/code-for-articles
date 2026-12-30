@@ -3,9 +3,9 @@
   "name": "overview_acc",
   "position": {
     "x": 646,
-    "y": 480,
+    "y": 450,
     "z": 13000,
-    "height": 228,
+    "height": 258,
     "width": 610,
     "tabOrder": 13000
   },
@@ -82,6 +82,13 @@
               }
             },
             "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"

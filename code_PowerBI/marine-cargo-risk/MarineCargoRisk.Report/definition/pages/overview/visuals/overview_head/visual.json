@@ -3,9 +3,9 @@
   "name": "overview_head",
   "position": {
     "x": 24,
-    "y": 8,
+    "y": 2,
     "z": 1000,
-    "height": 58,
+    "height": 68,
     "width": 1232,
     "tabOrder": 1000
   },
@@ -22,7 +22,7 @@
                     "value": "Which cargo-ship accidents turn serious, and which months were abnormal?",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "18pt",
+                      "fontSize": "16pt",
                       "color": "#1A1C22",
                       "fontWeight": "bold"
                     }

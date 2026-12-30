@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "Risk Factor.Factor",
-              "nativeQueryRef": "Factor",
-              "active": true
+              "nativeQueryRef": "Factor"
             },
             {
               "field": {
@@ -43,7 +42,6 @@
               },
               "queryRef": "Risk Factor.Odds Ratio",
               "nativeQueryRef": "Odds Ratio",
-              "active": true,
               "displayName": "Odds ratio"
             },
             {
@@ -59,7 +57,6 @@
               },
               "queryRef": "Risk Factor.CI Low",
               "nativeQueryRef": "CI Low",
-              "active": true,
               "displayName": "95% CI low"
             },
             {
@@ -75,7 +72,6 @@
               },
               "queryRef": "Risk Factor.CI High",
               "nativeQueryRef": "CI High",
-              "active": true,
               "displayName": "95% CI high"
             },
             {
@@ -91,7 +87,6 @@
               },
               "queryRef": "Risk Factor.P Value",
               "nativeQueryRef": "P Value",
-              "active": true,
               "displayName": "p-value"
             },
             {
@@ -107,7 +102,6 @@
               },
               "queryRef": "Risk Factor.Clear Effect",
               "nativeQueryRef": "Clear Effect",
-              "active": true,
               "displayName": "Clear effect"
             }
           ]

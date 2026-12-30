@@ -27,7 +27,7 @@ table 'Ship Type'
 		source =
 				let
 				    Source = #table(
-				        type table [#"Ship Type" = type text, Order = Int64.Type],
+				        type table [#"Ship Type" = text, Order = Int64.Type],
 				        {
 				            {"General cargo", 1},
 				            {"Tanker", 2},

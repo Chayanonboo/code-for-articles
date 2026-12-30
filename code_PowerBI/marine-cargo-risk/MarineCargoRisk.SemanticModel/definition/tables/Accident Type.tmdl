@@ -27,7 +27,7 @@ table 'Accident Type'
 		source =
 				let
 				    Source = #table(
-				        type table [#"Accident Type" = type text, Order = Int64.Type],
+				        type table [#"Accident Type" = text, Order = Int64.Type],
 				        {
 				            {"Contact", 1},
 				            {"Damage / loss of equipment", 2},

@@ -2,7 +2,7 @@
 
 Which cargo-ship accidents turn serious, and which months were abnormal? A Power BI version of the [marine cargo risk dashboard](https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/dashboards/#marine), on 1,619 events reported to the UK Marine Accident Investigation Branch (MAIB), 2013–2021.
 
-> **Status:** draft. The files pass Microsoft's model reader and report schemas, but the report has not been opened in Power BI Desktop yet.
+![Overview page in Power BI Desktop](screenshots/overview.jpg)
 
 ## Open it
 
@@ -18,6 +18,12 @@ Which cargo-ship accidents turn serious, and which months were abnormal? A Power
 | Risk matrix | Which accident types are frequent, which are severe, and which are both? |
 | Ports and conditions | Where do events happen, and which conditions go with serious outcomes? |
 | Data checks | Do 12 DAX figures match the ones published from the Python version? |
+
+| | |
+|---|---|
+| ![Risk matrix](screenshots/risk-matrix.jpg) | ![Ports and conditions](screenshots/ports-and-conditions.jpg) |
+
+All 12 figures matched when the report was refreshed in Power BI Desktop on 30 December 2026 ([screenshot](screenshots/data-checks.jpg)).
 
 ## Model
 

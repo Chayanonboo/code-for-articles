@@ -3,9 +3,9 @@
   "name": "checks_head",
   "position": {
     "x": 24,
-    "y": 8,
+    "y": 2,
     "z": 29000,
-    "height": 58,
+    "height": 68,
     "width": 1232,
     "tabOrder": 29000
   },
@@ -22,7 +22,7 @@
                     "value": "Do the DAX figures match the published ones?",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "18pt",
+                      "fontSize": "16pt",
                       "color": "#1A1C22",
                       "fontWeight": "bold"
                     }

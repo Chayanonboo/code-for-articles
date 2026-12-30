@@ -5,7 +5,7 @@
     "x": 24,
     "y": 236,
     "z": 11000,
-    "height": 236,
+    "height": 206,
     "width": 1232,
     "tabOrder": 11000
   },
@@ -43,11 +43,11 @@
                       "Entity": "Events"
                     }
                   },
-                  "Property": "Events"
+                  "Property": "Monthly Events"
                 }
               },
-              "queryRef": "Events.Events",
-              "nativeQueryRef": "Events",
+              "queryRef": "Events.Monthly Events",
+              "nativeQueryRef": "Monthly Events",
               "displayName": "Events"
             },
             {
@@ -118,7 +118,7 @@
             }
           },
           "selector": {
-            "metadata": "Events.Events"
+            "metadata": "Events.Monthly Events"
           }
         },
         {
@@ -315,7 +315,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Control limit: mean + 2 standard deviations of the previous 24 months'"
+                  "Value": "'Control limit: mean + 2 standard deviations of the previous 24 months. With only a few events a month, it can flag normal swings'"
                 }
               }
             }

@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "Data Check.Check",
-              "nativeQueryRef": "Check",
-              "active": true
+              "nativeQueryRef": "Check"
             },
             {
               "field": {
